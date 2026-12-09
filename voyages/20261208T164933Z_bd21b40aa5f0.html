@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>바투미 · 조지아 → 아테네 | Blackship</title>
+  <meta name="description" content="바투미 · 조지아 → 아테네">
+  <meta name="robots" content="index, follow">
+  <meta property="og:site_name" content="Blackship">
+  <meta property="og:title" content="바투미 · 조지아 → 아테네 | Blackship">
+  <meta property="og:description" content="바투미 · 조지아 → 아테네">
+  <meta property="og:type" content="website">
+  <link rel="alternate" hreflang="ko" href="https://blackship.kr/journey/voyages/20261208T164933Z_bd21b40aa5f0.html">
+  <link rel="alternate" hreflang="en" href="https://blackship.kr/en/journey/voyages/20261208T164933Z_bd21b40aa5f0.html">
+  <link rel="alternate" hreflang="x-default" href="https://blackship.kr/journey/voyages/20261208T164933Z_bd21b40aa5f0.html">
+  <link rel="icon" href="../../favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="../../style.css?v=9d920babb282">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="../../index.html">Blackship</a>
+    <nav class="nav">
+
+      <a href="../../index.html">홈</a>
+      <a href="../../journey/index.html">🧭 여행기</a>
+      <a href="../../treasure/index.html">💎 보물창고</a>
+      <a class="mobile-optional" href="../../shield/index.html">🛡️ 보호막</a>
+      <a class="mobile-optional" href="../../toolbox/index.html">🧰 공구함</a>
+      <a href="../../badamail/index.html">⚓ 바다메일</a>
+      <a href="../../about/index.html">소개</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero-journey"><div class="banner-hidden-content" aria-hidden="true"><h1>Blackship Treasure</h1><p>인터넷 바다를 항해하며 발견한 쓸 만한 해외직구 상품들을 모아둔 작은 보물섬입니다.</p></div></section><div id="journey-page-top"></div><section class="journey-section"><header><h1>블랙쉽의 여정</h1><p>바투미 · 조지아 → 아테네</p></header><section class="card journey-status-card"><div class="journey-voyage-picker" style="margin:12px 0 18px"><input id="journey-voyage-date" type="search" maxlength="10" aria-label="지난 항적 날짜 검색" placeholder="날짜 검색 (YYYY-MM-DD)" style="box-sizing:border-box;max-width:100%;width:210px;padding:9px 12px;margin:0 6px 6px 0"><select id="journey-voyage-select" aria-label="항해 선택" title="현재 항해 또는 완료된 과거 항해를 선택하여 지도와 항적을 확인할 수 있습니다." style="max-width:100%;padding:9px 12px"><option value="../index.html">현재 항해</option><option value="20261208T164933Z_bd21b40aa5f0.html" selected data-start="2026-12-05" data-end="2026-12-09">2026-12-09 · 바투미 · 조지아 → 아테네</option><option value="20261202T035902Z_5e05176fa2b7.html"  data-start="2026-11-28" data-end="2026-12-02">2026-12-02 · 테살로니키 · 그리스 → 바투미 · 조지아</option><option value="20261124T092514Z_fb4a0c92f655.html"  data-start="2026-11-21" data-end="2026-11-24">2026-11-24 · 시티아 → 테살로니키 · 그리스</option><option value="20261116T173718Z_16a18321d4d8.html"  data-start="2026-10-13" data-end="2026-11-17">2026-11-17 · 인천항 → 시티아</option></select> <span title="현재 항해 또는 완료된 과거 항해를 선택하여 지도와 항적을 확인할 수 있습니다." aria-label="현재 항해 또는 완료된 과거 항해를 선택하여 지도와 항적을 확인할 수 있습니다." style="cursor:help;display:inline-block;padding:5px;vertical-align:middle" role="img">ⓘ</span></div><script>(function(){
+      const selector=document.getElementById('journey-voyage-select');
+      if(!selector)return;
+      const search=document.getElementById('journey-voyage-date');
+      const options=Array.from(selector.options);
+      function dateRange(q){
+        const m=/^(\d{4})(?:-(\d{2})(?:-(\d{2}))?)?$/.exec(q);
+        if(!m)return null;
+        const y=Number(m[1]), month=m[2]?Number(m[2]):1;
+        if(y<1 || month<1 || month>12)return null;
+        const leap=y%4===0 && (y%100!==0 || y%400===0);
+        const days=[31,leap?29:28,31,30,31,30,31,31,30,31,30,31];
+        const day=m[3]?Number(m[3]):1;
+        if(day<1 || day>days[month-1])return null;
+        const pad=n=>String(n).padStart(2,'0');
+        return [m[1]+'-'+pad(month)+'-'+pad(day),m[1]+'-'+pad(m[2]?month:12)+'-'+pad(m[3]?day:m[2]?days[month-1]:31)];
+      }
+      function filter(){
+        const raw=search.value.normalize('NFKC').replace(/\D/g, '');
+        const q=raw.replace(/^(\d{4})(\d{2})(\d{2})?$/,(_,y,m,d)=>y+'-'+m+(d?'-'+d:''));
+        const range=dateRange(q), previous=selector.value;
+        const matches=options.filter(o=>o===options[0] || !q || !range || (o.dataset.start<=range[1] && o.dataset.end>=range[0]));
+        selector.options.length=0;
+        matches.forEach(o=>selector.add(o.cloneNode(true))); 
+        selector.value=matches.some(o=>o.value===previous)?previous:'';
+        if(selector.selectedIndex<0)selector.selectedIndex=-1;
+
+      }
+      search.addEventListener('input',filter);
+      search.addEventListener('search',filter);
+      search.addEventListener('change',filter);
+      search.addEventListener('compositionend',filter);
+      selector.addEventListener('change',()=>{if(selector.value)window.location.href=selector.value;});
+    })();</script><div id="20261208T164933Z_bd21b40aa5f0" class="journey-voyage-panel"><p><strong>도착</strong> · 37.9171°, 23.6195°</p><p>바투미 · 조지아 → 아테네</p><p>출발 일시: 2026-12-05 19:24 · 도착 일시: 2026-12-09 01:49 · 항해일수: 3일 6시간 24분</p><p>순항속도: 기록 없음 · 현재 항로 이동 거리: 1,742.7 km · 남은 항로: 0.0 km</p><div role="progressbar" aria-label="항로 진행률" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100" class="journey-detail-progress-track"><div class="journey-home-progress-fill" style="width:100%"></div></div><p>항로 진행률: 100.0%</p><div id="20261208T164933Z_bd21b40aa5f0-map" class="journey-route-map" style="--journey-map-height:380px">
+      <a href="https://www.openstreetmap.org/export/embed.html?bbox=23.46950,37.76710,23.76950,38.06710&amp;layer=mapnik&amp;marker=37.917095,23.619500" target="_blank" rel="noopener noreferrer" class="journey-route-map-fallback">지도 열기 ↗</a>
+    </div>
+    <script>(function(){
+      const id="20261208T164933Z_bd21b40aa5f0-map", route=[], whole=[], travelled=[[41.8,41.099999999999994],[41.80135402480125,41.09146862217304],[41.80121311050259,41.092356690829575],[41.8,41.099999999999994],[41.85155994691724,40.772014311106744],[41.85141187253326,40.77296559066096],[41.85126894640769,40.77388374407414],[41.851055078860995,40.77525752779664],[41.85037181689165,40.779645712798924],[41.84968863121795,40.78403224197635],[41.849005605153145,40.78841658188725],[41.84832306148797,40.792796663062404],[41.84526532840531,40.81240478783715],[41.84481297918909,40.815303564479905],[41.84466116047688,40.816276346168024],[41.84416728561677,40.81944046435845],[41.84302382503979,40.826763975170024],[41.83864617829366,40.854771543466256],[41.838538454631426,40.855460147740246],[41.83839182859667,40.856397382515695],[41.82293457623623,40.95490467605623],[41.822244911131676,40.95928626610237],[41.821556046068224,40.963661623506454],[41.820866714981904,40.96803879142868],[41.81925112591036,40.978293083492304],[41.81701091977654,40.992501454976406],[41.81636964285428,40.99656648897121],[41.81618904378447,40.997711122117494],[41.81605069237576,40.99858793738639],[41.815983363856326,40.999014621654396],[41.815292096941334,41.00339479026229],[41.815086426824834,41.00469778408308],[41.81498077713793,41.00536707315578],[41.81483923247312,41.0062637143061],[41.81472458622645,41.00698992711739],[41.81403286932144,41.01137085462622],[41.840723468732676,40.84148723596803],[41.84080295593685,40.84097870228834],[41.84092796833901,40.8401788813793],[41.841247404376055,40.83813497571222],[41.841932758135066,40.833748900705416],[41.842501272477314,40.83010968383957],[41.842580188318465,40.82960445856759],[41.84268713170044,40.82891977421903],[41.8436154204107,40.82297539473524],[41.84429983743677,40.818591301311244],[41.844842313635176,40.81511559678597],[41.8450309368019,40.81390689631954],[41.845138006715445,40.813220751186066],[41.85143109720278,40.77284208802746],[41.85211414503644,40.768453469578986],[41.85279635324199,40.76406908039132],[41.85347824303666,40.75968557280822],[41.85416008489497,40.7553012081471],[41.85484176133861,40.75091674147646],[41.855522783740746,40.746535316806586],[41.85620436856954,40.74214910721918],[41.856886497481675,40.737758227028905],[41.86063429594203,40.71361264997054],[41.860735689542906,40.71295891893362],[41.86085678276104,40.71217814139462],[41.86093899979118,40.71164800627278],[41.86161958723665,40.70725892464884],[41.8622994863881,40.702873112068914],[41.86297865290031,40.6984908573653],[41.86365744367283,40.69410985964896],[41.86433722933133,40.68972127024648],[41.8650158188529,40.68533923368676],[41.865694468640854,40.680955638706365],[41.866373275024955,40.67656986163087],[41.86705216372268,40.67218238088884],[41.86773105839779,40.66779368869814],[41.86840945929168,40.66340701610034],[41.869087925887925,40.659018745579374],[41.86976614662691,40.654630891850275],[41.870383489711585,40.650635874794204],[41.870667021830734,40.648800725042264],[41.87076632400007,40.648157947352246],[41.87090791714152,40.647241378855995],[41.87115218357606,40.64566005951585],[41.87183089235824,40.64126546905521],[41.87250768261436,40.63688212739498],[41.87387877349834,40.62799843986829],[41.87395758256314,40.62748766710365],[41.8740625479454,40.62680734678804],[41.875543778039315,40.61720392005034],[41.87622058141108,40.61281404850263],[41.887633920847534,40.53860690689757],[41.88897954997717,40.52983563346555],[42.11746489037977,38.96531761882741],[42.1175999787966,38.96434393338026],[42.1176082878106,38.96428404189456],[42.11770616282044,38.96357853941598],[42.1177121999691,38.963535021359974],[42.117789797582795,38.9629756570545],[42.11840424618486,38.958545649137534],[42.11901678825263,38.954128077963986],[42.11962980266657,38.94970579084526],[42.120242554831606,38.945284085360925],[42.120854875729314,38.94086418227732],[42.12146725835006,38.936442523119524],[42.12207911039536,38.93202338491679],[42.13273420487516,38.854855198851055],[42.132736052170735,38.85484178524007],[42.13283801919556,38.854101361900916],[42.13298813479797,38.85301124524011],[42.13317146777349,38.851679800412],[42.13356762978032,38.84880228921128],[42.1341764722205,38.84437889129714],[42.134316,38.843365000000006],[42.1348268464681,38.839970275889016],[42.13509480500542,38.838189325246276],[42.137082285302704,38.82497361332881],[42.13774481149237,38.82056573119064],[42.14232554548438,38.79005615129327],[42.144307447065735,38.77683778505988],[42.208493,38.34267299999999],[42.208149,37.980452000000014],[42.206641,36.392454999999984],[42.2056,35.29560000000001],[42.19756516612074,34.89251146689935],[42.19753830837432,34.89127330705696],[42.19753731890087,34.89122770341774],[42.19751666713983,34.890276078887155],[42.19751592148996,34.89024172644136],[42.19744560707744,34.887004430393205],[42.197347602971405,34.88249927846729],[42.1957482149654,34.81009066520025],[42.19573324584116,34.809422587662226],[42.19571183581585,34.808467351405085],[42.194193579059935,34.74160840658047],[42.1940899492766,34.737106448274375],[42.193365142251444,34.70583037423944],[42.193347574620965,34.70507684651312],[42.19333110348816,34.70437054324972],[42.193315396255144,34.703697170323295],[42.19321028407134,34.69919533101415],[42.19310508988103,34.694697522666644],[42.19290095117229,34.6859905142137],[42.1928887288317,34.685470093105494],[42.192872265296266,34.68476924263348],[42.192856448122185,34.68409607899892],[42.19275053248996,34.67959272896405],[42.192644546425626,34.675093876849644],[42.19232872340422,34.66173203190948],[42.19231350190014,34.66108969627663],[42.19229057743337,34.66012258741665],[42.192161885895786,34.654699869693985],[42.19205475459493,34.65019384580569],[42.19151413649097,34.62756739712927],[42.19147974203824,34.62613416875229],[42.191456522841946,34.625167038003184],[42.191439088254576,34.62444107175679],[42.153718745487886,33.34894067009819],[42.15367856460401,33.3477970966276],[42.153652036831936,33.34704227725442],[42.15333054057504,33.33790566044104],[42.15330740164231,33.33724887130205],[42.15327427359323,33.33630873104323],[42.15316587228875,33.33323394052235],[42.15300716319434,33.32873638859692],[42.15284834807331,33.32424082898132],[42.15268937745943,33.31974585719087],[42.1344,32.8322],[42.04804828945147,32.446407180130166],[42.040003037461794,32.4108076627943],[42.03975287427864,32.409701637312],[42.03974920154119,32.40968539976069],[42.03954146605831,32.4087669992802],[42.039533020368395,32.408729661619134],[42.03921085589169,32.40730544781684],[42.0382382395727,32.40300629824185],[42.035323961384655,32.39012966348801],[41.242447,29.132430999999997],[41.186306,29.096025999999995],[41.15205,29.05051900000001],[41.12453144978526,29.06659725615515],[41.117776,29.07054199999999],[41.050547,29.042327999999998],[41.027893,28.995000000000005],[40.97788652493126,28.9796463019195],[40.97694402900705,28.979357153019663],[40.9762747037794,28.97915181547654],[40.974867307518274,28.978720064308533],[40.97161588256321,28.97772268725808],[40.971568,28.977708000000007],[40.97113366044054,28.97631149601804],[40.96732289766152,28.96406210618329],[40.9660526256561,28.959980159322186],[40.96478184255465,28.95589719011889],[40.96351075829873,28.951813873456018],[40.96223886062871,28.94772856428716],[40.96096541029317,28.943638889638976],[40.92302137411526,28.82206615010034],[40.8558378210707,28.608144242262085],[40.85455399225676,28.604072776392258],[40.85327089162668,28.600004230981824],[40.85198790771403,28.59593666630883],[40.850704645022184,28.591868828370878],[40.84942061027169,28.587799154024708],[40.848136212086544,28.583728938953072],[40.84685180635046,28.57965931096649],[40.84556765867448,28.575591111234615],[40.84428332742899,28.57152294037718],[40.82216,28.501542],[40.81081682489173,28.46537973043482],[40.809570206034046,28.461408431939333],[40.8092023999045,28.460236839604022],[40.808929607724565,28.45936793300004],[40.80685220062394,28.45275182296899],[40.805938565354595,28.449842596551946],[40.805825,28.44948099999999],[40.60495,27.277634000000006],[40.440676,26.76818800000001],[40.1,26.19999999999999],[39.666724,25.76672400000001],[39.600208,25.700208000000003],[39.4,25.5],[39.153055,25.337941999999998],[38.25762415411423,24.74901264280095],[38.115863,24.657285],[37.90673,24.520040999999992],[37.856919,24.372281999999984],[37.769372,24.114615000000015],[37.715634,24.08306300000001],[37.621498,24.063647000000003],[37.615875,23.888901000000004],[37.616154,23.885914000000014],[37.8192,23.642499999999984],[37.917095,23.619499999999988]], ahead=[], stops=[{"name": "바투미 · 조지아", "position": [41.8, 41.099999999999994], "kind": "origin", "content": "\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/바빌론_타워\" target=\"_blank\" rel=\"noopener noreferrer\">바빌론 타워\u003c/a>\u003cbr>바빌론 타워(조지아어: ბაბილონის კოშკი)는 조지아 바투미에 건설 중이다. 그것은 170미터(47층)이며 높은 것이다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/바투미_자유광장\" target=\"_blank\" rel=\"noopener noreferrer\">바투미 자유광장\u003c/a>\u003cbr>자유광장(조지아어: თავისუფლების მოედანი)는 조지아 아자리야 자치공화국의 중심 도시 바투미에 위치한 중앙 광장이다. 바투미 흑해 연안 항구(ბათუმის საზღვაო პორტი)와 인접해 있다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/바투미\" target=\"_blank\" rel=\"noopener noreferrer\">바투미\u003c/a>\u003cbr>바투미(조지아어: ბათუმი, 조지아어 발음: [ˈb̥a&#x27;tʰu.mi])는 흑해에 면한 조지아의 항만도시이자 자치공화국인 아자리야의 수도이다. 인구는 약 15만 4100명(2015년)이다.\u003c/p>\u003cp>\u003ca href=\"https://commons.wikimedia.org/wiki/File:Untitled1_-_panoramio_(112).jpg\" target=\"_blank\" rel=\"noopener noreferrer\">\u003cimg loading=\"lazy\" style=\"width:100%;max-width:240px;height:auto\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Untitled1_-_panoramio_%28112%29.jpg/1280px-Untitled1_-_panoramio_%28112%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"File:Untitled1 - panoramio (112).jpg\">\u003c/a>\u003cbr>File:Untitled1 - panoramio (112).jpg\u003cbr>G.N. · CC BY-SA 3.0\u003c/p>\u003cp>\u003ca href=\"https://commons.wikimedia.org/wiki/File:Batumi_Panorama_(26).jpg\" target=\"_blank\" rel=\"noopener noreferrer\">\u003cimg loading=\"lazy\" style=\"width:100%;max-width:240px;height:auto\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Batumi_Panorama_%2826%29.jpg/1280px-Batumi_Panorama_%2826%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"File:Batumi Panorama (26).jpg\">\u003c/a>\u003cbr>File:Batumi Panorama (26).jpg\u003cbr>Soghomon Matevosyan · CC BY-SA 4.0\u003c/p>\u003cp>\u003ca href=\"https://commons.wikimedia.org/wiki/File:Batumi_Dec_2019_08_35_43_332000.jpeg\" target=\"_blank\" rel=\"noopener noreferrer\">\u003cimg loading=\"lazy\" style=\"width:100%;max-width:240px;height:auto\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Batumi_Dec_2019_08_35_43_332000.jpeg/1280px-Batumi_Dec_2019_08_35_43_332000.jpeg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"File:Batumi Dec 2019 08 35 43 332000.jpeg\">\u003c/a>\u003cbr>File:Batumi Dec 2019 08 35 43 332000.jpeg\u003cbr>Robot8A · CC BY-SA 4.0\u003c/p>\u003cp>\u003ca href=\"https://commons.wikimedia.org/wiki/File:Batumi2025building-former-national-bank.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">\u003cimg loading=\"lazy\" style=\"width:100%;max-width:240px;height:auto\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Batumi2025building-former-national-bank.jpg/1280px-Batumi2025building-former-national-bank.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"File:Batumi2025building-former-national-bank.jpg\">\u003c/a>\u003cbr>File:Batumi2025building-former-national-bank.jpg\u003cbr>Vitaly Zdanevich · CC BY 4.0\u003c/p>"}, {"name": "아테네", "position": [37.917095, 23.619499999999988], "kind": "visited", "content": "\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/피레아스_지구\" target=\"_blank\" rel=\"noopener noreferrer\">피레아스 지구\u003c/a>\u003cbr>피레아스(그리스어: Περιφερειακή ενότητα Πειραιώς) 또는 피레아스시와 구별하여 광역 피레아스(Ευρύτερος Πειραιάς)라고도 불리는 이 지역은 그리스의 지구 중 하나이다. 아티키주에 속해 있다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/칼리테아\" target=\"_blank\" rel=\"noopener noreferrer\">칼리테아\u003c/a>\u003cbr>칼리테아(그리스어: Καλλιθέα)는 그리스 아티키주 남아테네 지구의 도시로 면적은 4.749km2, 높이는 25m, 인구는 100,641명(2011년 기준), 인구 밀도는 21,000명/km2이다. 도시 이름은 그리스어로 &quot;좋은 경치&quot;를 뜻한다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/네아스미르니\" target=\"_blank\" rel=\"noopener noreferrer\">네아스미르니\u003c/a>\u003cbr>네아스미르니(그리스어: Νέα Σμύρνη, &quot;새로운 스미르나&quot;라는 뜻)는 그리스의 수도인 아테네 남부에 위치한 도시로 면적은 3.524km2, 높이는 50m, 인구는 73,076명(2011년 기준), 인구 밀도는 21,000명/km2이다.\n1922년 그리스-터키 인구 교환으로 인해 생겨난 난민들이 정착하면서 신설되었으며 도시 이름은 스미르나(현재의 터키 이즈미르)에서 유래된 이름이다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/아테네\" target=\"_blank\" rel=\"noopener noreferrer\">아테네\u003c/a>\u003cbr>아테네(그리스어: Αθήνα 아티나[*], 영어: Athens 애선스[*])는 그리스의 수도이자 최대의 도시이며, 아티키 주의 중심 도시이다. 세계적으로 오래된 도시이며, 역사 시대가 개막한 지 3,400년에 이른다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/유로비전_송_콘테스트_2006\" target=\"_blank\" rel=\"noopener noreferrer\">유로비전 송 콘테스트 2006\u003c/a>\u003cbr>유로비전 송 콘테스트 2006(Eurovision Song Contest 2006)은 제51회 유로비전 송 콘테스트이다. 2006년 5월 18일 (준결승전), 5월 20일 (결승전) 그리스 아테네 올림픽 인도어 홀(Olympic Indoor Hall)에서 개최되었다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/필로파포스_기념비\" target=\"_blank\" rel=\"noopener noreferrer\">필로파포스 기념비\u003c/a>\u003cbr>필로파포스 기념비(그리스어: Μνημείο Φιλοπάππου)는 고대 그리스 시대의 마우솔레움 및 기념비로, 콤마게네 왕국의 왕족인 가이우스 율리우스 안티오코스 에피파네스 필로파포스(그리스어: Γάιος Ιούλιος Αντίοχος Επιφανής Φιλόπαππος, 서기 65–116년)에게 헌정된 것이다. 그리스 아테네 아크로폴리스의 남서쪽 무세이온 언덕에 있다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/아카데메이아\" target=\"_blank\" rel=\"noopener noreferrer\">아카데메이아\u003c/a>\u003cbr>아카데메이아 또는 아카데미아(Ἀκαδημ(ε)ια, Akadēm(e)íā)는 고대 그리스의 아테네 서북쪽 교외에 위치한 고대의 영웅 아카데메스의 성스러운 숲에서 기원한 신역(神域)으로, 리케이온, 키노사르게스 등과 함께 대표적인 김나시온 소재지이기도 했다.\n청년 교육에 열심이었던 소크라테스가 자주 이곳 아카데메이아나 리케이온의 김나시온의 청년들을 둘러보았다고, 플라톤의 대화편 『뤼시스』 등에 그려져 있다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/아테네의_아고라\" target=\"_blank\" rel=\"noopener noreferrer\">아테네의 아고라\u003c/a>\u003cbr>아테네의 아고라(그리스어: Αρχαία Αγορά της Αθήνας)는 고대 그리스 아테네에 있던 아고라이다. 아테네의 아고라는 아테네 중앙 북서부에 위치한, 주위에 각종 공공 시설이 배치된 광장 · 시장이며, 시민 교류의 장소이기도 했다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/아크로폴리스_(아테네)\" target=\"_blank\" rel=\"noopener noreferrer\">아크로폴리스 (아테네)\u003c/a>\u003cbr>아크로폴리스는 그리스 아테네의 바위지대에 있는 성채이며, 건축학적, 역사적으로 매우 중요한 고대 건축물들의 유적지가 있으며, 이 중에 파르테논 신전이 가장 유명하다. 아크로폴리스라는 단어는 그리스어 단어 ἄκρον (아크론, &quot;아주 높은, 최상의&quot;)과 πόλις (폴리스 &quot;도시&quot;)에서 온 것이다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/판드로세이온\" target=\"_blank\" rel=\"noopener noreferrer\">판드로세이온\u003c/a>\u003cbr>판드로세이온 (고대 그리스어: Πανδρόσειον, Panderoseion)은 그리스 아테네 아크로폴리스에 위치한 성역이다. 판드로세이온은 아테나 여신의 첫 번째 여사제로 여겨졌던 케크롭스 1세의 딸 판드로수스 (Pandrosus)에게 바쳐졌다.\u003c/p>\u003cp>\u003ca href=\"https://commons.wikimedia.org/wiki/File:20071025-Piraeus-A479-0028.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">\u003cimg loading=\"lazy\" style=\"width:100%;max-width:240px;height:auto\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/20071025-Piraeus-A479-0028.jpg/1280px-20071025-Piraeus-A479-0028.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"File:20071025-Piraeus-A479-0028.jpg\">\u003c/a>\u003cbr>File:20071025-Piraeus-A479-0028.jpg\u003cbr>©2007 K. Krallis, SV1XV · CC BY-SA 3.0\u003c/p>\u003cp>\u003ca href=\"https://commons.wikimedia.org/wiki/File:Athens_Acropolis_from_the_coast_off_Piraeus_01.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">\u003cimg loading=\"lazy\" style=\"width:100%;max-width:240px;height:auto\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Athens_Acropolis_from_the_coast_off_Piraeus_01.jpg/1280px-Athens_Acropolis_from_the_coast_off_Piraeus_01.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"File:Athens Acropolis from the coast off Piraeus 01.jpg\">\u003c/a>\u003cbr>File:Athens Acropolis from the coast off Piraeus 01.jpg\u003cbr>Ad Meskens\nYou are free to use this picture for any purpose as long as you credit its author, Ad Meskens.\nExample:  © Ad Meskens / Wikimedia Commons\n  If you use this work outside of the Wikimedia projects, a message or a copy is very much appreciated.\n\n\tThis image is not in the public domain. A statement such as &quot;From Wikimedia Commons&quot; or similar is not by itself sufficient. If you do not provide clear attribution to the author you do not comply with the terms of the file&#x27;s license and you may not use this file. If you are unable or unwilling to provide attribution you should contact Ad Meskens to negotiate a different license.\n\n · CC BY-SA 4.0\u003c/p>\u003cp>\u003ca href=\"https://commons.wikimedia.org/wiki/File:20080921-Piraeus-Elyros.JPG\" target=\"_blank\" rel=\"noopener noreferrer\">\u003cimg loading=\"lazy\" style=\"width:100%;max-width:240px;height:auto\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/20080921-Piraeus-Elyros.JPG/1280px-20080921-Piraeus-Elyros.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"File:20080921-Piraeus-Elyros.JPG\">\u003c/a>\u003cbr>File:20080921-Piraeus-Elyros.JPG\u003cbr>©2008 K. Krallis, SV1XV · CC BY-SA 3.0\u003c/p>\u003cp>\u003ca href=\"https://commons.wikimedia.org/wiki/File:NavigatorOfTheSeas_Piraeus_20110706b.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">\u003cimg loading=\"lazy\" style=\"width:100%;max-width:240px;height:auto\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/NavigatorOfTheSeas_Piraeus_20110706b.jpg/1280px-NavigatorOfTheSeas_Piraeus_20110706b.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"File:NavigatorOfTheSeas Piraeus 20110706b.jpg\">\u003c/a>\u003cbr>File:NavigatorOfTheSeas Piraeus 20110706b.jpg\u003cbr>HG32 · CC BY-SA 3.0\u003c/p>\u003cp>\u003ca href=\"https://commons.wikimedia.org/wiki/File:20060916-Piraeus-A1443-Roen.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">\u003cimg loading=\"lazy\" style=\"width:100%;max-width:240px;height:auto\" src=\"https://upload.wikimedia.org/wikipedia/commons/8/84/20060916-Piraeus-A1443-Roen.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled\" alt=\"File:20060916-Piraeus-A1443-Roen.jpg\">\u003c/a>\u003cbr>File:20060916-Piraeus-A1443-Roen.jpg\u003cbr>Copyright © 2006, K. Krallis, Sv1xv · CC BY-SA 3.0\u003c/p>\u003cp>\u003ca href=\"https://commons.wikimedia.org/wiki/File:20080823-Piraeus-PLS601.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">\u003cimg loading=\"lazy\" style=\"width:100%;max-width:240px;height:auto\" src=\"https://upload.wikimedia.org/wikipedia/commons/5/59/20080823-Piraeus-PLS601.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled\" alt=\"File:20080823-Piraeus-PLS601.jpg\">\u003c/a>\u003cbr>File:20080823-Piraeus-PLS601.jpg\u003cbr>©2008 K. Krallis, SV1XV · CC BY-SA 3.0\u003c/p>\u003cp>\u003ca href=\"https://commons.wikimedia.org/wiki/File:Piraiki_Pireas_Greece_(200527415).jpeg\" target=\"_blank\" rel=\"noopener noreferrer\">\u003cimg loading=\"lazy\" style=\"width:100%;max-width:240px;height:auto\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Piraiki_Pireas_Greece_%28200527415%29.jpeg/1280px-Piraiki_Pireas_Greece_%28200527415%29.jpeg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"File:Piraiki Pireas Greece (200527415).jpeg\">\u003c/a>\u003cbr>File:Piraiki Pireas Greece (200527415).jpeg\u003cbr>\nGeorgios Liakopoulos · CC BY-SA 3.0\u003c/p>\u003cp>\u003ca href=\"https://commons.wikimedia.org/wiki/File:Athens_Port_of_Piraeus_04.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">\u003cimg loading=\"lazy\" style=\"width:100%;max-width:240px;height:auto\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Athens_Port_of_Piraeus_04.jpg/1280px-Athens_Port_of_Piraeus_04.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"File:Athens Port of Piraeus 04.jpg\">\u003c/a>\u003cbr>File:Athens Port of Piraeus 04.jpg\u003cbr>Ad Meskens\nYou are free to use this picture for any purpose as long as you credit its author, Ad Meskens.\nExample:  © Ad Meskens / Wikimedia Commons\n  If you use this work outside of the Wikimedia projects, a message or a copy is very much appreciated.\n\n\tThis image is not in the public domain. A statement such as &quot;From Wikimedia Commons&quot; or similar is not by itself sufficient. If you do not provide clear attribution to the author you do not comply with the terms of the file&#x27;s license and you may not use this file. If you are unable or unwilling to provide attribution you should contact Ad Meskens to negotiate a different license.\n\n · CC BY-SA 4.0\u003c/p>\u003cp>\u003ca href=\"https://commons.wikimedia.org/wiki/File:20071025-Piraeus-A439-Atreus.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">\u003cimg loading=\"lazy\" style=\"width:100%;max-width:240px;height:auto\" src=\"https://upload.wikimedia.org/wikipedia/commons/d/d2/20071025-Piraeus-A439-Atreus.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled\" alt=\"File:20071025-Piraeus-A439-Atreus.jpg\">\u003c/a>\u003cbr>File:20071025-Piraeus-A439-Atreus.jpg\u003cbr>Copyright (C)2007, K. Krallis, SV1XV · CC BY-SA 3.0\u003c/p>\u003cp>\u003ca href=\"https://commons.wikimedia.org/wiki/File:NavigatorOfTheSeas_Piraeus_20110706a.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">\u003cimg loading=\"lazy\" style=\"width:100%;max-width:240px;height:auto\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/NavigatorOfTheSeas_Piraeus_20110706a.jpg/1280px-NavigatorOfTheSeas_Piraeus_20110706a.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"File:NavigatorOfTheSeas Piraeus 20110706a.jpg\">\u003c/a>\u003cbr>File:NavigatorOfTheSeas Piraeus 20110706a.jpg\u003cbr>HG32 · CC BY-SA 3.0\u003c/p>\u003cp>\u003ca href=\"https://commons.wikimedia.org/wiki/File:NavigatorOfTheSeas_Piraeus_20110706c.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">\u003cimg loading=\"lazy\" style=\"width:100%;max-width:240px;height:auto\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/NavigatorOfTheSeas_Piraeus_20110706c.jpg/1280px-NavigatorOfTheSeas_Piraeus_20110706c.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"File:NavigatorOfTheSeas Piraeus 20110706c.jpg\">\u003c/a>\u003cbr>File:NavigatorOfTheSeas Piraeus 20110706c.jpg\u003cbr>HG32 · CC BY-SA 3.0\u003c/p>"}, {"number": 1, "name": "발견지점 1", "position": [40.97788652493126, 28.979646301919505], "kind": "discovery", "content": "\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/테오도시우스_오벨리스크\" target=\"_blank\" rel=\"noopener noreferrer\">테오도시우스 오벨리스크\u003c/a>\u003cbr>테오도시우스 오벨리스크(튀르키예어: Dikilitaş)는 터키 이스탄불 술탄아흐메트 광장에 위치한 오벨리스크이다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/튀르키예와_이슬람_예술_박물관\" target=\"_blank\" rel=\"noopener noreferrer\">튀르키예와 이슬람 예술 박물관\u003c/a>\u003cbr>튀르키예와 이슬람 예술 박물관(튀르키예어: Türk ve İslam Eserleri Müzesi)은 튀르키예 이스탄불 파티흐 술탄아흐메트 광장에 있는 박물관이다. 1524년에 지어진 이 건물은 원래 술레이만 대제의 두 번째 대재상이었던 파르갈리 이브라힘 파샤의 궁전이었다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/쿰카프\" target=\"_blank\" rel=\"noopener noreferrer\">쿰카프\u003c/a>\u003cbr>쿰카푸(튀르키예어: Kumkapı))는 이스탄불 파티흐의 4분의 1정도를 차지하는 지구이다. 남쪽으로는 마르마라해의 해안과 접해있다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/술탄_아흐메트_모스크\" target=\"_blank\" rel=\"noopener noreferrer\">술탄 아흐메트 모스크\u003c/a>\u003cbr>술탄 아흐메트 모스크(튀르키예어: Sultan Ahmet Camii)는 튀르키예의 이스탄불에 있는 대표적인 모스크로, 세계문화유산인 이스탄불 역사지구의 유서깊은 건축물 가운데 하나이다. 술탄 아흐메드 사원이라고도 한다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/콘스탄틴_오벨리스크\" target=\"_blank\" rel=\"noopener noreferrer\">콘스탄틴 오벨리스크\u003c/a>\u003cbr>콘스탄틴 오벨리스크(튀르키예어: Örme Dikilitaş, Konstantin Dikilitaşı)는 터키 이스탄불 술탄아흐메트 광장에 위치한 오벨리스크이다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/뱀기둥\" target=\"_blank\" rel=\"noopener noreferrer\">뱀기둥\u003c/a>\u003cbr>뱀기둥(고대 그리스어: Τρικάρηνος Ὄφις, 튀르키예어: Yılanlı Sütun)은 터키 이스탄불 술탄아흐메트 광장에 위치한 기둥이다. 새 수도의 위상을 높이기 위해 콘스탄티누스 1세와 그 후계자 (특히 테오도시우스 1세)는 제국 전역에서 예술 작품을 모아 콘스탄티노폴리스를 장식했다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/2016년_1월_이스탄불_폭탄_테러\" target=\"_blank\" rel=\"noopener noreferrer\">2016년 1월 이스탄불 폭탄 테러\u003c/a>\u003cbr>2016년 1월 12일 현지 시간 10시 20분 경에 터키의 이스탄불 술탄 아흐메트 모스크가 있는 술탄아흐메트 광장에서 폭탄 테러가 발생하였다. 이 테러로 이스탄불 당국은 10명이 사망하고 15명이 부상했다고 밝혔다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/술탄아흐메트_광장\" target=\"_blank\" rel=\"noopener noreferrer\">술탄아흐메트 광장\u003c/a>\u003cbr>술탄아흐메트 광장(튀르키예어: Sultanahmet Meydanı)은 터키 이스탄불에 위치한 광장이다. 본래 이 장소는 동로마 제국의 수도 콘스탄티노폴리스에 있던 키르쿠스 콘스탄티노폴리스 경마장(그리스어: Ιππόδρομος της Κωνσταντινούπολης, 영어: Hippodrome of Constantinople)이었다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/아야_소피아\" target=\"_blank\" rel=\"noopener noreferrer\">아야 소피아\u003c/a>\u003cbr>아야 소피아 또는 하기아 소피아(그리스어: Αγία Σοφία 고대: 하기아 소피아, 현대: 아야 소피아[*], 영어: Hagia Sophia, 라틴어: Sancta Sophia 상크타 소피아[*], 튀르키예어: Ayasofya 아야소프야[*], ‘거룩한 지혜’라는 뜻)의 정식 명칭은 하기아 소피아 그랜드 모스크이다. 튀르키예의 이스탄불에 있는 동방 정교회 대성당으로 세워졌으며, 현재는 이슬람 모스크 및 정교회 성당으로 사용 중이다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/아야_이리니\" target=\"_blank\" rel=\"noopener noreferrer\">아야 이리니\u003c/a>\u003cbr>아야 이리니(튀르키예어: Aya İrini) 또는 하기아 에이리니(그리스어: Ἁγία Εἰρήνη)는 튀르키예 이스탄불 톱카프 궁전 바깥 뜰에 위치한 동방 정교회 교회당이다. 화요일을 제외하고 매일 박물관으로 개방된다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/누루오스마니예_모스크\" target=\"_blank\" rel=\"noopener noreferrer\">누루오스마니예 모스크\u003c/a>\u003cbr>누루오스마니예 모스크(튀르키예어: Nuruosmaniye Camii 누루오스마니예 자미[*])는 터키 이스탄불 젬베를리타슈에 위치한 모스크이다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/카팔르차르슈\" target=\"_blank\" rel=\"noopener noreferrer\">카팔르차르슈\u003c/a>\u003cbr>카팔르차르슈(튀르키예어: Kapalıçarşı, 영어: Grand Bazaar)는 터키 이스탄불에 있는 바자르이다. 1,200여개의 가게가 모여 있고 매일 250,000명에서 400,000명의 관광객이 이 곳을 찾는다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/베야지드_모스크\" target=\"_blank\" rel=\"noopener noreferrer\">베야지드 모스크\u003c/a>\u003cbr>베야지드 모스크(튀르키예어: Bayezid Camii 베야지드 자미[*]) 또는 베야지트 모크스(튀르키예어: Beyazıt Camii 베야지트 자미[*])는 터키 이스탄불 베야지트 광장에 위치한 모스크이다. 고대 콘스탄티노폴리스의 테오도시우스 포룸 근처에 위치하고 있다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/톱카프_궁전\" target=\"_blank\" rel=\"noopener noreferrer\">톱카프 궁전\u003c/a>\u003cbr>톱카프 궁전(오스만 튀르크어: طوپقپو سرايى, 튀르키예어: Topkapı Sarayı)은 15세기 중순부터 19세기 중순까지 약 400년 동안 오스만 제국의 군주가 거주한 튀르키예 이스탄불의 궁전이다. 이스탄불 구시가지가 있는 반도, 보스포루스 해협과 마르마라해, 금각만이 합류하는 지점이 내려다보이는 언덕 위에 세워져 있다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/바예지드_타워\" target=\"_blank\" rel=\"noopener noreferrer\">바예지드 타워\u003c/a>\u003cbr>바예지드 타워(튀르키예어: Beyazıt Kulesi)는 이스탄불 대학교 바예지드 캠퍼스에 있는 85m의 타워이다.\u003c/p>"}, {"number": 2, "name": "발견지점 2", "position": [40.74607300169177, 28.092844587777993], "kind": "discovery", "content": "\u003cp>\u003ca href=\"https://commons.wikimedia.org/wiki/File:Duvar%C3%A7izimleri.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">\u003cimg loading=\"lazy\" style=\"width:100%;max-width:240px;height:auto\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Duvar%C3%A7izimleri.jpg/1280px-Duvar%C3%A7izimleri.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"File:Duvarçizimleri.jpg\">\u003c/a>\u003cbr>File:Duvarçizimleri.jpg\u003cbr>Kızıldeniz · CC BY-SA 4.0\u003c/p>"}, {"number": 3, "name": "발견지점 3", "position": [40.745038384563486, 28.08673210531153], "kind": "discovery", "content": "\u003cp>\u003ca href=\"https://en.wikipedia.org/wiki/HMAS_AE2\" target=\"_blank\" rel=\"noopener noreferrer\">HMAS AE2\u003c/a>\u003cbr>HMAS AE2(원래 AE2로 알려짐)는 호주 왕립 해군(RAN)의 E급 잠수함입니다. 초기 해군을 위해 주문된 두 대의 잠수함 중 하나인 AE2는 영국의 비커스 암스트롱에서 건조되었으며 1914년에 RAN에 취역했습니다.\u003c/p>\u003cp>\u003ca href=\"https://commons.wikimedia.org/wiki/File:Shawty.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">\u003cimg loading=\"lazy\" style=\"width:100%;max-width:240px;height:auto\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Shawty.jpg/1280px-Shawty.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"File:Shawty.jpg\">\u003c/a>\u003cbr>File:Shawty.jpg\u003cbr>Kızıldeniz · CC BY-SA 4.0\u003c/p>\u003cp>\u003ca href=\"https://commons.wikimedia.org/wiki/File:Duvar%C3%A7izimleri_2.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">\u003cimg loading=\"lazy\" style=\"width:100%;max-width:240px;height:auto\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Duvar%C3%A7izimleri_2.jpg/1280px-Duvar%C3%A7izimleri_2.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"File:Duvarçizimleri 2.jpg\">\u003c/a>\u003cbr>File:Duvarçizimleri 2.jpg\u003cbr>Kızıldeniz · CC BY-SA 4.0\u003c/p>"}, {"number": 4, "name": "발견지점 4", "position": [40.65725602681635, 27.575543041650743], "kind": "discovery", "content": "\u003cp>\u003ca href=\"https://en.wikipedia.org/wiki/Marmara_Island\" target=\"_blank\" rel=\"noopener noreferrer\">마르마라 섬\u003c/a>\u003cbr>마르마라 섬(터키어: Marmara Adası)은 마르마라 해에 위치한 터키의 섬입니다. 면적은 126.1 km²(48.7 평방 마일)로, 마르마라 해에서 가장 큰 섬이며, 터키에서 두 번째로 큰 섬입니다 - 첫 번째는 괵제아다(구 터키어: İmroz; 그리스어: Ίμβρος Imvros)입니다.\u003c/p>\u003cp>\u003ca href=\"https://en.wikipedia.org/wiki/Proconnesus_(city)\" target=\"_blank\" rel=\"noopener noreferrer\">프로코네수스 (도시)\u003c/a>\u003cbr>프로코네수스 또는 프로콘네소스(고대 그리스어: Προκόννησος)는 프로코네수스 섬의 남서쪽 해안에 위치한 그리스의 도시입니다. 아리스트에아스는 아리마스페이아의 시인으로, 이곳의 토착민이었습니다.\u003c/p>\u003cp>\u003ca href=\"https://en.wikipedia.org/wiki/SS_Kurtuluş\" target=\"_blank\" rel=\"noopener noreferrer\">SS 쿠르툴루스\u003c/a>\u003cbr>SS 쿠르툴루스는 터키의 화물선으로, 제2차 세계 대전 중 축의 점령 하에 그리스가 겪었던 기근 동안 식량 지원을 운반하는 인도적 역할로 유명해졌습니다. 그녀는 1942년 2월 20일 이스탄불, 터키에서 피레우스, 그리스로 가는 다섯 번째 항해 중 마르마라 해에서 침몰했습니다. 터키어로 &#x27;쿠르툴루스&#x27;는 &#x27;해방&#x27;을 의미합니다.\u003c/p>\u003cp>\u003ca href=\"https://en.wikipedia.org/wiki/Marmara_District\" target=\"_blank\" rel=\"noopener noreferrer\">마르마라 구역\u003c/a>\u003cbr>마르마라는 터키 발리케시르 주의 자치체이자 구역입니다. 면적은 134 km²이며, 인구는 10,601명(2022년 기준)입니다.\u003c/p>"}], position=[37.917095, 23.619499999999988], currentPopup="37.9171°, 23.6195°", shipLabel="블랙쉽";
+      const mobile=window.matchMedia('(max-width: 768px)');
+      const archived=true;
+      const homeMap=id==='journey-home-map';
+      function render(){
+        if(!window.L) return;
+        const root=document.getElementById(id);
+        if(!root || root.dataset.mapped || root.closest('[hidden]')) return;
+        root.dataset.mapped='1';root.textContent='';
+        const map=L.map(root,{scrollWheelZoom:false}).setView(position,7);
+        if(homeMap){
+          const syncHomeInteraction=()=>{
+            const enabled=!mobile.matches;
+            ['dragging','touchZoom','doubleClickZoom','boxZoom','keyboard'].forEach(key=>{
+              if(map[key]) map[key][enabled?'enable':'disable']();
+            });
+            if(map.tap) map.tap[enabled?'enable':'disable']();
+            root.style.touchAction=enabled?'':'pan-y';
+          };
+          syncHomeInteraction();
+          if(mobile.addEventListener) mobile.addEventListener('change',syncHomeInteraction);
+          else mobile.addListener(syncHomeInteraction);
+        }
+        if(!homeMap){
+          const wrapper=document.createElement('div');
+          wrapper.className='journey-map-mobile-wrap';
+          root.parentNode.insertBefore(wrapper,root);
+          wrapper.appendChild(root);
+          const toggle=document.createElement('button');
+          toggle.type='button';toggle.className='journey-map-mobile-toggle';
+          toggle.setAttribute('aria-controls',id);
+          const update=()=>{
+            const collapsed=wrapper.classList.contains('journey-map-collapsed');
+            toggle.textContent=collapsed?"\uc9c0\ub3c4 \ud3bc\uce58\uae30":"\uc9c0\ub3c4 \uc811\uae30";
+            toggle.setAttribute('aria-expanded',String(!collapsed));
+            if(!collapsed) setTimeout(()=>map.invalidateSize(),60);
+          };
+          toggle.addEventListener('click',()=>{wrapper.classList.toggle('journey-map-collapsed');update();});
+          wrapper.insertBefore(toggle,root);
+          update();
+        }
+        // 일반 휠은 페이지 스크롤, Ctrl + 휠은 지도 확대·축소에만 사용한다.
+        root.addEventListener('wheel',function(event){
+          if((homeMap && mobile.matches) || !event.ctrlKey || event.deltaY===0) return;
+          event.preventDefault();
+          event.stopPropagation();
+          const point=map.mouseEventToContainerPoint(event);
+          map.setZoomAround(point,map.getZoom()+(event.deltaY<0?1:-1));
+        },{passive:false});
+        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
+          maxZoom:19,attribution:'&copy; OpenStreetMap contributors'
+        }).addTo(map);
+        if(whole.length>1) L.polyline(whole,{color:'#312e81',weight:5,opacity:.95}).addTo(map);
+
+        // 항해 이력은 시간 순서대로 그린다. 같은 길을 여러 번 지나면
+        // 나중에 통과한 항적이 앞선 표시를 덮는다. 색상 자체의 우선권은 없다.
+        for(let i=1;i<travelled.length;i++){
+          L.polyline([travelled[i-1],travelled[i]],{color:'#ef4444',weight:5,opacity:.95}).addTo(map);
+        }
+        let panel=null, activeMarker=null;
+        function closeArchivePopup(){
+          if(panel) panel.remove();
+          panel=null;activeMarker=null;
+        }
+        function positionArchivePopup(){
+          if(!panel)return;
+          const r=root.getBoundingClientRect(), p=map.latLngToContainerPoint(activeMarker.getLatLng());
+          if(!root.getClientRects().length || p.x<0 || p.y<0 || p.x>r.width || p.y>r.height || r.bottom<0 || r.top>innerHeight){closeArchivePopup();return;}
+          const w=panel.offsetWidth,h=panel.offsetHeight,x=r.left+p.x,y=r.top+p.y;
+          panel.style.left=Math.max(8,Math.min(x-w/2,document.documentElement.clientWidth-w-8))+'px';
+          panel.style.top=Math.max(8,Math.min(y-h-12>=8?y-h-12:y+12,innerHeight-h-8))+'px';
+        }
+        function bindStopPopup(marker,content){
+          if(!archived)return marker.bindPopup(content,{maxWidth:280,maxHeight:320});
+          marker.options.bubblingMouseEvents=false;
+          marker.on('click',e=>{
+            if(e.originalEvent)L.DomEvent.stopPropagation(e.originalEvent);
+            const same=activeMarker===marker;closeArchivePopup();if(same)return;
+            activeMarker=marker;panel=document.createElement('div');
+            panel.className='journey-archive-popup';panel.setAttribute('role','dialog');
+            panel.setAttribute('aria-label',"\ud56d\uc801 \uc815\ubcf4");
+            panel.style.cssText='position:fixed;z-index:10000;box-sizing:border-box;width:min(320px,calc(100% - 16px));max-height:min(50dvh,calc(100dvh - 16px));display:flex;align-items:stretch;overflow:hidden;padding:10px 6px 10px 12px;background:#fff;color:#263746;border:1px solid #dce4e8;border-radius:8px;box-shadow:0 3px 12px #18344926;overflow-wrap:anywhere;font:14px/1.5 system-ui,sans-serif;text-align:left';
+            const close=document.createElement('button');close.type='button';close.textContent='×';
+            close.setAttribute('aria-label',"\ub2eb\uae30");
+            close.style.cssText='position:absolute;top:0;right:0;z-index:1;background:#fff;color:#536674;cursor:pointer;font:16px/18px system-ui,sans-serif;border:0;border-radius:4px;padding:0;width:18px;height:18px;margin:0;box-shadow:none';
+            close.addEventListener('click',closeArchivePopup);
+            const scroll=document.createElement('div');
+            scroll.style.cssText='flex:1;min-width:0;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:0 4px 0 0;scrollbar-gutter:stable;scrollbar-width:thin';
+            const frame=document.createElement('div');
+            frame.style.cssText='position:relative;display:flex;flex:1;min-width:0;min-height:0';
+            scroll.className='journey-archive-scroll';
+            scroll.style.paddingRight='4px';
+            scroll.style.scrollbarWidth='auto';
+            const style=document.createElement('style');
+            style.textContent='.journey-archive-scroll::-webkit-scrollbar{width:18px} .journey-archive-scroll::-webkit-scrollbar-track{margin-top:20px;background:transparent} .journey-archive-scroll::-webkit-scrollbar-thumb{background:#b8c5cd;border:6px solid white;border-radius:10px}';
+            panel.append(style);
+            scroll.append(content);frame.append(scroll,close);panel.append(frame);document.body.appendChild(panel);
+            panel.querySelectorAll('p').forEach(p=>{
+              p.style.margin='0 0 8px';
+              const photo=p.querySelector('img');
+              if(photo){
+                p.style.margin='0 0 16px';
+                const link=photo.closest('a');
+                if(link){
+                  link.style.display='block';link.style.margin='0 0 4px';
+                  const separator=link.nextElementSibling;
+                  if(separator && separator.tagName==='BR')separator.remove();
+                }
+                const creditBreak=p.querySelector('br');
+                if(creditBreak){
+                  const credit=document.createElement('span');
+                  credit.style.cssText='display:block;margin-top:2px';
+                  while(creditBreak.nextSibling)credit.appendChild(creditBreak.nextSibling);
+                  creditBreak.replaceWith(credit);
+                }
+              }
+              const heading=p.firstElementChild;
+              if(heading && heading.tagName==='A' && heading.nextElementSibling && heading.nextElementSibling.tagName==='BR' && !heading.querySelector('img')){
+                heading.style.fontWeight='700';
+              }
+            });
+            panel.querySelectorAll('strong').forEach(title=>{title.style.display='block';title.style.marginBottom='12px';title.style.fontWeight='700';});
+            // 사진 묶음의 시작을 지역 설명과 구분한다.
+            const photoGroups=new Set();
+            content.querySelectorAll('p').forEach(p=>{
+              if(!p.querySelector('img') || photoGroups.has(p.parentElement))return;
+              photoGroups.add(p.parentElement);
+              const heading=document.createElement('div');
+              heading.textContent="사진정보";
+              heading.style.cssText='font-weight:700;margin:0 0 8px';
+              const previous=p.previousElementSibling;
+              if(previous && previous.tagName==='P'){
+                previous.style.marginBottom='16px';
+              }
+              p.before(heading);
+            });
+            panel.querySelectorAll('hr').forEach(hr=>{hr.style.cssText='border:0;border-top:1px solid #e1e8ec;margin:6px 0';});
+            panel.querySelectorAll('img').forEach(img=>{img.style.maxWidth='100%';img.style.height='auto';img.style.borderRadius='4px';img.style.display='block';img.addEventListener('load',positionArchivePopup);});
+            positionArchivePopup();close.focus({preventScroll:true});
+          });
+          return marker;
+        }
+        if(archived){
+          map.on('click zoomstart',closeArchivePopup);
+          map.on('move resize',positionArchivePopup);
+          window.addEventListener('scroll',positionArchivePopup,{passive:true});
+          window.addEventListener('resize',positionArchivePopup);
+          document.addEventListener('blackship-voyage-selected',closeArchivePopup);
+          document.addEventListener('keydown',e=>{if(e.key==='Escape')closeArchivePopup();});
+          document.addEventListener('click',e=>{if(panel && !panel.contains(e.target) && !root.contains(e.target))closeArchivePopup();});
+        }
+        const stopLayer=L.layerGroup().addTo(map);
+        function drawStops(){
+          closeArchivePopup();
+          stopLayer.clearLayers();
+          const groups=[];
+          const shipPixel=map.latLngToLayerPoint(position);
+          const merged=[];
+          stops.forEach(stop=>{
+            const aligned=[stop.position[0],stop.position[1]+360*Math.round((position[1]-stop.position[1])/360)];
+            const pixel=map.latLngToLayerPoint(aligned);
+            if(pixel.distanceTo(shipPixel)<=14){merged.push(stop);return;}
+            stop={...stop,position:aligned};
+            const group=groups.find(g=>g.pixel.distanceTo(pixel)<=14);
+            if(group) group.stops.push(stop); else groups.push({pixel,stops:[stop]});
+          });
+          const shipContent=document.createElement('div');
+          const names=[...new Set(merged.map(s=>s.name).filter(Boolean))];
+          const shipTitle=shipLabel+' · '+(names.length?names.join(' / '):currentPopup);
+          if(archived){const title=document.createElement('strong');title.textContent=shipTitle;shipContent.appendChild(title);}
+          else shipContent.textContent=shipTitle;
+          merged.forEach(s=>{if(s.content){const body=document.createElement('div');body.innerHTML=s.content;shipContent.appendChild(body);}});
+          const shipMarker=L.circleMarker(position,{radius:8,color:'#fff',weight:2,fillColor:'#0c6688',fillOpacity:1})
+            .addTo(stopLayer);
+          bindStopPopup(shipMarker,shipContent);
+          groups.forEach(group=>{
+            const stop=group.stops[0];
+            const color=stop.kind==='discovery'?'#b7791f':stop.kind==='origin'?'#0c6688':(stop.kind==='visited'?'#ef4444':(stop.kind==='next'?'#312e81':'#2563eb'));
+            const grouped=group.stops.length>1;
+            const number=grouped?'+'+group.stops.length:stop.number;
+            const marker=number ? L.marker(stop.position,{icon:L.divIcon({className:'',iconSize:[26,26],iconAnchor:[13,13],html:`<span style="display:flex;align-items:center;justify-content:center;width:26px;height:26px;box-sizing:border-box;border:2px solid ${color};border-radius:50%;background:#fff;color:#222;font-size:11px;font-weight:bold">${number}</span>`})}).addTo(stopLayer) : L.circleMarker(stop.position,{radius:6,color,fillColor:'#fff',fillOpacity:1,weight:2}).addTo(stopLayer);
+            const content=document.createElement('div');
+            group.stops.forEach(entry=>{
+              const title=document.createElement(archived?'strong':'div');title.textContent=entry.name;content.appendChild(title);
+              if(entry.content){const body=document.createElement('div');body.innerHTML=entry.content;content.appendChild(body);}
+              if(group.stops.length>1) content.appendChild(document.createElement('hr'));
+            });
+            bindStopPopup(marker,content);
+          });
+        }
+        map.on('zoomend',drawStops);
+        drawStops();
+        // 전체 여정(실제 지나온 항적 + 남은 확정 항로)을 화면에 담는다.
+        // 날짜변경선 부근에서는 두 구간의 경도 세계 복사본을 현재 위치에 맞춘다.
+        const fullBounds=[];
+        if(travelled.length){
+          const offset=360*Math.round((position[1]-travelled[travelled.length-1][1])/360);
+          travelled.forEach(p=>fullBounds.push([p[0],p[1]+offset]));
+        }
+        const planned=whole.length?whole:route;
+        if(planned.length){
+          const offset=360*Math.round((position[1]-planned[0][1])/360);
+          planned.forEach(p=>fullBounds.push([p[0],p[1]+offset]));
+        }
+        fullBounds.push(position);
+        if(fullBounds.length>1) map.fitBounds(L.latLngBounds(fullBounds),{padding:[22,22],maxZoom:9});
+        setTimeout(()=>map.invalidateSize(),100);
+        // Leaflet must recalculate its viewport when the responsive container changes.
+        if(window.ResizeObserver){
+          const observer=new ResizeObserver(()=>map.invalidateSize({pan:false}));
+          observer.observe(root);
+        }
+      }
+      document.addEventListener('blackship-voyage-selected',render);
+      if(window.L){render();return;}
+      if(!document.querySelector('link[data-blackship-leaflet]')){
+        const css=document.createElement('link');css.rel='stylesheet';css.dataset.blackshipLeaflet='1';
+        css.href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';document.head.appendChild(css);
+      }
+      if(!document.querySelector('script[data-blackship-leaflet]')){
+        const js=document.createElement('script');js.dataset.blackshipLeaflet='1';
+        js.src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';
+        js.onload=()=>document.dispatchEvent(new Event('blackship-leaflet-ready'));
+        document.head.appendChild(js);
+      }
+      document.addEventListener('blackship-leaflet-ready',render,{once:true});
+    })();</script><section class="journey-epilogue" style="margin-top:24px"><h2>항해 후일담</h2><div class="journey-epilogue-body" style="overflow-wrap:anywhere"><h1>항해의 끝에서</h1><p>⚓ 플린트: 결국 바투미를 떠나 아테네에 다다랐네. 블랙쉽과 갈매기 그리고 나, 참 묘한 조합이지.</p><p>🐦 갈매기: 맞아, 근데 생각보다 조용했어. 바다라고 다 요란한 건 아니더라고.</p><p>⚓ 플린트: 그런 게 또 바다의 매력이야. 덜 흔한 풍경에서 시간을 보내는 것도 좋고. 갈매기 너랑 이런 여정 함께하는 게 나에겐 큰 위안이지.</p><p>🐦 갈매기: 나도야, 선장. 플린트호크와 블랙쉽, 우리만의 속도로 돌아다니는 이 모험이 참 좋다니까.</p><p>⚓ 플린트: 이젠 아테네에서 잠시 숨 고르고, 다음을 준비할 차례. 여전히 너와 내가 만나 바다를 누비는 순간들이 기대돼.</p><p>🐦 갈매기: 다음엔 또 어떤 바다로 날아갈지 궁금하다. 늘 그렇듯 천천히, 또 자유롭게 가자고.</p><p>⚓ 플린트: 그래, 또 만나자. 블랙쉽과 갈매기, 그리고 선장 플린트호크의 이야기, 아직 끝나지 않았으니까.</p><hr><h1>Epilogue of the Voyage</h1><p>⚓ Flint: So we finally left Old Batumi and arrived at Athens. Strange team — Blackship, gull, and me.</p><p>🐦 Gull: Yeah, but it was quieter than I expected. The sea isn't always loud and wild.</p><p>⚓ Flint: That's part of the charm. Spending time in the less obvious scenes is nice. Having you on this trip is a real comfort.</p><p>🐦 Gull: Same here, Captain. Wandering at our own pace on Blackship with Flinthawk — I really like this adventure.</p><p>⚓ Flint: Now, it's time to catch our breath in Athens and get ready for what's next. I still look forward to the moments when you and I roam the seas.</p><p>🐦 Gull: I wonder which sea we'll fly next. As always, slowly and freely.</p><p>⚓ Flint: Sure thing. Until next time. The stories of Blackship, the gull, and Captain Flinthawk are not over yet.</p></div></section></div></section></section>
+  </main>
+
+  <footer class="site-footer">
+    <p>⚓ Blackship — 끝나지 않는 항해</p>
+    <p>© 2026 Blackship. All rights reserved.</p>
+  </footer>
+  <img class="visitor-counter-tracker" src="https://hits.sh/blackship.kr.svg?label=visitors&amp;color=000000&amp;labelColor=000000" alt="" width="1" height="1" aria-hidden="true">
+  <script>
+  (function () {
+    const header = document.querySelector('.site-header');
+    const mobile = matchMedia('(max-width: 768px) and (hover: none) and (pointer: coarse)');
+    let inverted = false;
+    try { inverted = sessionStorage.getItem('blackship-secret-menu') === '1'; } catch (err) {}
+    function apply() {
+      document.body.classList.toggle('show-pc-menu', mobile.matches && inverted);
+      document.body.classList.toggle('show-mobile-menu', !mobile.matches && inverted);
+    }
+    function flip() {
+      inverted = !inverted;
+      apply();
+      try { sessionStorage.setItem('blackship-secret-menu', inverted ? '1' : '0'); } catch (err) {}
+    }
+    apply();
+    mobile.addEventListener('change', apply);
+    let clicks = 0, lastClick = 0;
+    let motionEnabled = false;
+    let motionReceived = false;
+    let lastMotion = 0, lastShake = 0, shakes = 0, cooldown = 0;
+    function motion(event) {
+      if (!mobile.matches) return;
+      const a = event.acceleration;
+      if (!a || ![a.x, a.y, a.z].every(Number.isFinite)) return;
+      motionReceived = true;
+      const now = performance.now();
+      if (now < cooldown || Math.hypot(a.x, a.y, a.z) < 10 || now - lastMotion < 180) return;
+      lastMotion = now;
+      shakes = now - lastShake > 900 ? 1 : shakes + 1;
+      lastShake = now;
+      if (shakes >= 3) { shakes = 0; cooldown = now + 1800; window.alert('🐦 갈매기: 야! 배 멀미 나잖아! 그만 흔들어!'); }
+    }
+    function enableMotion() {
+      if (!motionEnabled) {
+        window.addEventListener('devicemotion', motion);
+        motionEnabled = true;
+      }
+    }
+    if (typeof DeviceMotionEvent !== 'undefined') enableMotion();
+    if (header) header.addEventListener('click', function (event) {
+      if (event.target.closest('a, button, input, label')) return;
+      const now = performance.now();
+      clicks = now - lastClick > 650 ? 1 : clicks + 1;
+      lastClick = now;
+      if (clicks !== 7) return;
+      clicks = 0;
+      flip();
+    });
+    let permissionRequested = false;
+    document.addEventListener('click', function () {
+      if (!mobile.matches || motionReceived || permissionRequested) return;
+      if (typeof DeviceMotionEvent !== 'undefined' && typeof DeviceMotionEvent.requestPermission === 'function') {
+        permissionRequested = true;
+        DeviceMotionEvent.requestPermission().then(function (permission) {
+          if (permission === 'granted') enableMotion();
+        }).catch(function () {});
+      }
+    }, true);
+  })();
+  </script>
+</body>
+</html>
