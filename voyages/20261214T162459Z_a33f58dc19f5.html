@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>나폴리 → 바르셀로나 | Blackship</title>
+  <meta name="description" content="나폴리 → 바르셀로나">
+  <meta name="robots" content="index, follow">
+  <meta property="og:site_name" content="Blackship">
+  <meta property="og:title" content="나폴리 → 바르셀로나 | Blackship">
+  <meta property="og:description" content="나폴리 → 바르셀로나">
+  <meta property="og:type" content="website">
+  <link rel="alternate" hreflang="ko" href="https://blackship.kr/journey/voyages/20261214T162459Z_a33f58dc19f5.html">
+  <link rel="alternate" hreflang="en" href="https://blackship.kr/en/journey/voyages/20261214T162459Z_a33f58dc19f5.html">
+  <link rel="alternate" hreflang="x-default" href="https://blackship.kr/journey/voyages/20261214T162459Z_a33f58dc19f5.html">
+  <link rel="icon" href="../../favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="../../style.css?v=9d920babb282">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="../../index.html">Blackship</a>
+    <nav class="nav">
+
+      <a href="../../index.html">홈</a>
+      <a href="../../journey/index.html">🧭 여행기</a>
+      <a href="../../treasure/index.html">💎 보물창고</a>
+      <a class="mobile-optional" href="../../shield/index.html">🛡️ 보호막</a>
+      <a class="mobile-optional" href="../../toolbox/index.html">🧰 공구함</a>
+      <a href="../../badamail/index.html">⚓ 바다메일</a>
+      <a href="../../about/index.html">소개</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero-journey"><div class="banner-hidden-content" aria-hidden="true"><h1>Blackship Treasure</h1><p>인터넷 바다를 항해하며 발견한 쓸 만한 해외직구 상품들을 모아둔 작은 보물섬입니다.</p></div></section><div id="journey-page-top"></div><section class="journey-section"><header><h1>블랙쉽의 여정</h1><p>나폴리 → 바르셀로나</p></header><section class="card journey-status-card"><div class="journey-voyage-picker" style="margin:12px 0 18px"><input id="journey-voyage-date" type="search" aria-label="지난 항적 날짜 또는 항로 검색" placeholder="날짜 또는 항로 검색" style="box-sizing:border-box;max-width:100%;width:210px;padding:9px 12px;margin:0 6px 6px 0"><select id="journey-voyage-select" aria-label="항해 선택" title="현재 항해 또는 완료된 과거 항해를 선택하여 지도와 항적을 확인할 수 있습니다." style="max-width:100%;padding:9px 12px"><option value="../index.html">현재 항해</option><option value="20261214T162459Z_a33f58dc19f5.html" selected data-date="2026-12-15" data-route="나폴리 → 바르셀로나">2026-12-15 · 나폴리 → 바르셀로나</option><option value="20261211T180604Z_f21109413636.html"  data-date="2026-12-12" data-route="아테네 → 나폴리">2026-12-12 · 아테네 → 나폴리</option><option value="20261208T164933Z_bd21b40aa5f0.html"  data-date="2026-12-09" data-route="바투미 · 조지아 → 아테네">2026-12-09 · 바투미 · 조지아 → 아테네</option><option value="20261202T035902Z_5e05176fa2b7.html"  data-date="2026-12-02" data-route="테살로니키 · 그리스 → 바투미 · 조지아">2026-12-02 · 테살로니키 · 그리스 → 바투미 · 조지아</option><option value="20261124T092514Z_fb4a0c92f655.html"  data-date="2026-11-24" data-route="시티아 → 테살로니키 · 그리스">2026-11-24 · 시티아 → 테살로니키 · 그리스</option><option value="20261116T173718Z_16a18321d4d8.html"  data-date="2026-11-17" data-route="인천항 → 시티아">2026-11-17 · 인천항 → 시티아</option></select> <span title="현재 항해 또는 완료된 과거 항해를 선택하여 지도와 항적을 확인할 수 있습니다." aria-label="현재 항해 또는 완료된 과거 항해를 선택하여 지도와 항적을 확인할 수 있습니다." style="cursor:help;display:inline-block;padding:5px;vertical-align:middle" role="img">ⓘ</span></div><script>(function(){
+      const selector=document.getElementById('journey-voyage-select');
+      if(!selector)return;
+      const search=document.getElementById('journey-voyage-date');
+      const options=Array.from(selector.options);
+      function dateRange(q){
+        const m=/^(\d{4})(?:-(\d{2})(?:-(\d{2}))?)?$/.exec(q);
+        if(!m)return null;
+        const y=Number(m[1]), month=m[2]?Number(m[2]):1;
+        if(y<1 || month<1 || month>12)return null;
+        const leap=y%4===0 && (y%100!==0 || y%400===0);
+        const days=[31,leap?29:28,31,30,31,30,31,31,30,31,30,31];
+        const day=m[3]?Number(m[3]):1;
+        if(day<1 || day>days[month-1])return null;
+        const pad=n=>String(n).padStart(2,'0');
+        return [m[1]+'-'+pad(month)+'-'+pad(day),m[1]+'-'+pad(m[2]?month:12)+'-'+pad(m[3]?day:m[2]?days[month-1]:31)];
+      }
+      function filter(){
+        const input=search.value.normalize('NFKC').trim();
+        const isDate=/^[\d\s-]+$/.test(input);
+        const raw=isDate?input.replace(/\D/g, ''):input.toLowerCase();
+        const q=raw.replace(/^(\d{4})(\d{2})(\d{2})?$/,(_,y,m,d)=>y+'-'+m+(d?'-'+d:''));
+        const range=isDate?dateRange(q):null, previous=selector.value;
+        const matches=options.filter(o=>o===options[0] || !input || (isDate ? (range && o.dataset.date>=range[0] && o.dataset.date<=range[1]) : (o.dataset.route || "").normalize("NFKC").toLowerCase().includes(raw)));
+        selector.options.length=0;
+        matches.forEach(o=>selector.add(o.cloneNode(true))); 
+        if(matches.some(o=>o.value===previous)){
+          selector.value=previous;
+        }else{
+          const placeholder=document.createElement('option');
+          placeholder.value='';
+          placeholder.textContent=selector.getAttribute('aria-label');
+          placeholder.disabled=true;
+          selector.add(placeholder,0);
+          selector.selectedIndex=0;
+        }
+
+      }
+      search.addEventListener('input',filter);
+      search.addEventListener('search',filter);
+      search.addEventListener('change',filter);
+      search.addEventListener('compositionend',filter);
+      selector.addEventListener('change',()=>{if(selector.value)window.location.href=selector.value;});
+    })();</script><div id="20261214T162459Z_a33f58dc19f5" class="journey-voyage-panel"><p><strong>도착</strong> · 41.3122°, 2.2094°</p><p>나폴리 → 바르셀로나</p><p>출발 일시: 2026-12-13 03:06 · 도착 일시: 2026-12-15 01:24 · 항해일수: 1일 22시간 18분</p><p>순항속도: 기록 없음 · 현재 항로 이동 거리: 1,029.3 km · 남은 항로: 0.0 km</p><div role="progressbar" aria-label="항로 진행률" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100" class="journey-detail-progress-track"><div class="journey-home-progress-fill" style="width:100%"></div></div><p>항로 진행률: 100.0%</p><div id="20261214T162459Z_a33f58dc19f5-map" class="journey-route-map" style="--journey-map-height:380px">
+      <a href="https://www.openstreetmap.org/export/embed.html?bbox=2.05942,41.16217,2.35942,41.46217&amp;layer=mapnik&amp;marker=41.312166,2.209423" target="_blank" rel="noopener noreferrer" class="journey-route-map-fallback">지도 열기 ↗</a>
+    </div>
+    <script>(function(){
+      const id="20261214T162459Z_a33f58dc19f5-map", route=[], whole=[], travelled=[[40.806533,14.257507000000004],[40.636365,14.081362000000013],[40.683531,13.783658000000003],[40.8237933020538,12.913547102298992],[40.82447232815739,12.909224577216747],[40.82638011416243,12.897074072852632],[40.826832713576174,12.894190216285011],[40.827098654677656,12.89249547058867],[40.82710102675105,12.89248035345733],[40.82723109337477,12.891651423026303],[40.82723341419685,12.89163663177169],[40.82781301685963,12.887942250850386],[40.82849044678525,12.883623285825195],[40.837140129972134,12.828378759211404],[40.85143331362755,12.736686664634732],[40.8515102027732,12.736192043662612],[40.85160746981708,12.735566312384208],[40.85877775774836,12.6893738017653],[40.85944783812061,12.685050416167257],[40.860116837779735,12.680732876758839],[40.86078569914142,12.676415103685798],[40.86145451476911,12.672096499036343],[40.926028,12.249698999999993],[40.972163,11.872028999999998],[40.97549941157706,11.854552866802749],[40.97936452178248,11.834287889562432],[40.99861949326673,11.73301879280396],[41.120932,11.077041000000008],[41.17368802759068,10.831540311550071],[41.184653,10.780158],[41.26856406410621,10.389888082589692],[41.27126938947268,10.37718591375372],[41.271568824700346,10.375779523839839],[41.27327668806448,10.367756232662316],[41.296606,10.257853000000011],[41.335001,9.887387999999987],[41.353249,9.71342899999999],[41.384537,9.409102999999988],[41.309277,9.262160999999992],[41.295864,8.967599000000007],[41.296211,8.424768999999998],[41.296753,7.576446000000004],[41.29725615650818,7.48177758142927],[41.29729509277086,7.473783572915238],[41.297438120957835,7.443381342764951],[41.297445782455085,7.441703290968945],[41.297450739146164,7.440614802579233],[41.29745381471697,7.43993827313426],[41.29745389385902,7.439920852849809],[41.2978490466433,7.344216462142384],[41.29786546480478,7.339773759018698],[41.29787165513284,7.338086565661172],[41.29790868190148,7.327850873656132],[41.29792562719433,7.323080891532214],[41.297941224892284,7.318640431143308],[41.29795008531542,7.3160960921400715],[41.29796753281439,7.311038128504748],[41.298013890879126,7.297274125840062],[41.298030761121694,7.2921406098632815],[41.29807344100619,7.2788301197744545],[41.298087326330915,7.274393476129262],[41.29844291646995,7.131780955141352],[41.29845923232135,7.1229035081751135],[41.2984671320666,7.118466161815775],[41.298474860662736,7.1140292517033],[41.298482420213126,7.109591558903475],[41.29848980676667,7.105155429262624],[41.29858291220353,7.0360223530580015],[41.297505,6.401382000000012],[41.29755,6.330076999999989],[41.298007,5.616277999999994],[41.298377,5.037053000000014],[41.298495,4.853004999999996],[41.298996,4.070136999999988],[41.299424129112985,3.9559145732927448],[41.29966829417539,3.8713736289733163],[41.29987013423334,3.384201128440168],[41.299528,3.2373159999999928],[41.3,2.5],[41.312166,2.209422999999987]], ahead=[], stops=[{"name": "나폴리", "position": [40.806533, 14.257507000000004], "kind": "origin", "content": "\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/산_마르티노_국립박물관\" target=\"_blank\" rel=\"noopener noreferrer\">산 마르티노 국립박물관\u003c/a>\u003cbr>산 마르티노 국립박물관(이탈리아어: Museo nazionale di San Martino)은 이탈리아 나폴리의 박물관이다. 산 마르티노 수도원을 현재 박물관으로 사용하고 있는 것이다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/산타_키아라_성당_(나폴리)\" target=\"_blank\" rel=\"noopener noreferrer\">산타 키아라 성당 (나폴리)\u003c/a>\u003cbr>산타 키아라 성당(이탈리아어: Basilica di Santa Chiara 바실리카 디 산타 키아라[*])은 이탈리아 캄파니아주 나폴리현 나폴리에 있는 대성당이다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/나폴리_대성당\" target=\"_blank\" rel=\"noopener noreferrer\">나폴리 대성당\u003c/a>\u003cbr>나폴리 대성당(이탈리아어: Duomo di Napoli, Cattedrale di Santa Maria Assunta or Cattedrale di San Gennaro; 나폴리어: Viscuvato &#x27;e Napule)은 이탈리아 남부 나폴리에 있는 대성당이다. 이 대성당은 나폴리의 수호성인 성 야누아리오에게 봉헌되었다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/캄파니아주\" target=\"_blank\" rel=\"noopener noreferrer\">캄파니아주\u003c/a>\u003cbr>캄파니아주(이탈리아어: Regione Campania)는 이탈리아 남부 지중해에 면한 지역을 말한다. 이지역에는 약 580만명의 인구가 있으며 이탈리아에서 세 번째로 가장 인구가 많은 지역이고, 캄파니아주의 총 영역이 13,590 km2로 이탈리아내에서는 가장 인구 밀도가 높다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/나폴리\" target=\"_blank\" rel=\"noopener noreferrer\">나폴리\u003c/a>\u003cbr>나폴리(이탈리아어: Napoli, 나폴리어: Napule, 영어: Naples, 문화어: 나뽈리)는 이탈리아 남부에 있는 도시로, 캄파니아주의 주도이다. 이 도시는 이탈리아 통일 전까지는 양시칠리아 왕국의 수도였다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/무니치피오역\" target=\"_blank\" rel=\"noopener noreferrer\">무니치피오역\u003c/a>\u003cbr>무니치피오 (Municipio) 역은 이탈리아 나폴리 지하철 1호선의 역이다. 산페르디난도 구에 자리해 있다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/톨레도역\" target=\"_blank\" rel=\"noopener noreferrer\">톨레도역\u003c/a>\u003cbr>톨레도 (Toledo) 역은 이탈리아 나폴리 지하철 1호선의 역이다. 나폴리 시내 산주세페 구역에 위치해 있으며 2012년 4월 12일에 문을 열었다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/우니베르시타역\" target=\"_blank\" rel=\"noopener noreferrer\">우니베르시타역\u003c/a>\u003cbr>우니베르시타 (Universita) 역은 이탈리아 나폴리 지하철 1호선의 역이다. 2011년 3월 26일에 문을 열었다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/메르젤리나역\" target=\"_blank\" rel=\"noopener noreferrer\">메르젤리나역\u003c/a>\u003cbr>메르젤리나 (Mergelina) 역은 이탈리아 나폴리 지하철 6호선의 역이다. 나폴리의 메르젤리나 구에 위치해 있다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/산_마르티노_수도원\" target=\"_blank\" rel=\"noopener noreferrer\">산 마르티노 수도원\u003c/a>\u003cbr>산 마르티노 수도원(이탈리아어: Certosa di San Martino)은 이탈리아 나폴리에 있던 카르투시오회 수도원이다. 현재는 박물관으로 사용되고 있다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/나폴리_페데리코_2세_대학교\" target=\"_blank\" rel=\"noopener noreferrer\">나폴리 페데리코 2세 대학교\u003c/a>\u003cbr>나폴리 페데리코 2세 대학교(이탈리아어: Università degli Studi di Napoli Federico II)는 이탈리아 캄파니아주 나폴리에 있는 공립 연구 대학이다. 1224년에 설립되었으며 창립자인 프리드리히 2세의 이름을 따서 명명된 이 대학은 세계에서 가장 오래된 공립, 세속, 비종교 또는 국가 자금 지원 대학이며 지속적으로 운영되고 있는 세계에서 가장 오래된 10대 대학 중 하나이다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/시에나_대학교\" target=\"_blank\" rel=\"noopener noreferrer\">시에나 대학교\u003c/a>\u003cbr>시에나 대학교(이탈리아어: Università degli Studi di Siena, 약칭: UNISI)는 이탈리아 토스카나주의 시에나에 있는 최초의 공적 자금을 지원받는 대학이자, 이탈리아에서 가장 오래된 대학 중 하나이다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/반비텔리역\" target=\"_blank\" rel=\"noopener noreferrer\">반비텔리역\u003c/a>\u003cbr>반비텔리 (Vanvitelli) 역은 이탈리아 나폴리 지하철 1호선의 역이다. 보메로 구역의 반비텔리 광장에 위치해 있다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/단테역_(나폴리_지하철)\" target=\"_blank\" rel=\"noopener noreferrer\">단테역 (나폴리 지하철)\u003c/a>\u003cbr>단테 (Dante) 역은 이탈리아 나폴리 지하철 1호선의 역이다. 나폴리 역사지구의 단테 광장에 위치해 있다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/랄라역\" target=\"_blank\" rel=\"noopener noreferrer\">랄라역\u003c/a>\u003cbr>랄라 (Lala) 역은 이탈리아 나폴리 지하철 6호선의 역이다. 나폴리의 푸오리그로타 구에 위치해 있으며 우베르토 시올라가 설계하였다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/콰트로_조르나테역\" target=\"_blank\" rel=\"noopener noreferrer\">콰트로 조르나테역\u003c/a>\u003cbr>콰트로 조르나테(이탈리아어: Quattro Giornate)역은 이탈리아 나폴리 지하철 1호선의 역이다. 나폴리 지하철의 아트 스테이션 프로젝트에 참여하는 역이기도 하다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/살바토르_로사역\" target=\"_blank\" rel=\"noopener noreferrer\">살바토르 로사역\u003c/a>\u003cbr>살바토르 로사 (Salvator Rose) 역은 이탈리아 나폴리 지하철 1호선의 역이다. 2001년 4월 문을 열었으며, 살바토르 로사 로에 위치해 있다.\u003c/p>\u003cp>\u003ca href=\"https://commons.wikimedia.org/wiki/File:Faro_del_Porto_di_Napoli_-_Italia_(39895164141).jpg\" target=\"_blank\" rel=\"noopener noreferrer\">\u003cimg loading=\"lazy\" style=\"width:100%;max-width:240px;height:auto\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Faro_del_Porto_di_Napoli_-_Italia_%2839895164141%29.jpg/1280px-Faro_del_Porto_di_Napoli_-_Italia_%2839895164141%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"File:Faro del Porto di Napoli - Italia (39895164141).jpg\">\u003c/a>\u003cbr>File:Faro del Porto di Napoli - Italia (39895164141).jpg\u003cbr>Pom&#x27; from France, European Union · CC BY-SA 2.0\u003c/p>"}, {"name": "바르셀로나", "position": [41.312166, 2.209422999999987], "kind": "visited", "content": "\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/바르셀로네타_해변\" target=\"_blank\" rel=\"noopener noreferrer\">바르셀로네타 해변\u003c/a>\u003cbr>바로셀로네타 해변(Playa de la Barceloneta)는 스페인 바르셀로네타의 해변이다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/바르셀로나_왁스_박물관\" target=\"_blank\" rel=\"noopener noreferrer\">바르셀로나 왁스 박물관\u003c/a>\u003cbr>바르셀로나 왁스 박물관(카탈루냐어: Museu de Cera de Barcelona, 스페인어: Museo de cera de Barcelona)은 스페인 바르셀로나에 위치한 박물관이다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/바르셀로나_항\" target=\"_blank\" rel=\"noopener noreferrer\">바르셀로나 항\u003c/a>\u003cbr>바르셀로나 항구(카탈루냐어: Port de Barcelona, 스페인어: Puerto de Barcelona)은 스페인 바르셀로나에 있는 항구이다. 카탈루냐 지방에서 제일 큰 항구이다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/몬주이크\" target=\"_blank\" rel=\"noopener noreferrer\">몬주이크\u003c/a>\u003cbr>몬주이크(카탈루냐어: Montjuïc 문주이크, 스페인어: Montjuic)는 스페인 바르셀로나에 있는 언덕이다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/에스타디_올림픽_류이스_쿰파니스\" target=\"_blank\" rel=\"noopener noreferrer\">에스타디 올림픽 류이스 쿰파니스\u003c/a>\u003cbr>에스타디 올림픽 류이스 쿰파니스(카탈루냐어: Estadi Olímpic Lluís Companys 에스타디 울림픽 류이스 쿰파니스)는 스페인 카탈루냐 바르셀로나에 위치한 다목적 경기장이다. 옛 이름인 몬주익 올림픽 경기장(Estadi Olímpic de Montjuïc 에스타디 울림픽 데 문주익)으로도 잘 알려져 있다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/벨_항\" target=\"_blank\" rel=\"noopener noreferrer\">벨 항\u003c/a>\u003cbr>벨 항구(Port Vell)은 스페인 바르셀로나에 있는 항구이다. 바르셀로나 항구의 일부로 람블라 거리 끝에 위치해 있다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/바르셀로나_수족관\" target=\"_blank\" rel=\"noopener noreferrer\">바르셀로나 수족관\u003c/a>\u003cbr>바르셀로나 수족관(카탈루냐어: Aquarium de Barcelona)는 스페인 바르셀로나 벨 항구에 있는 수족관이다. 35개의 수족관과, 450종의 11,000마리의 동물이 있으며, 해저 80m의 수중 터널이 있다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/호안_미로_재단\" target=\"_blank\" rel=\"noopener noreferrer\">호안 미로 재단\u003c/a>\u003cbr>호안 미로 재단(카탈루냐어: Fundació Joan Miró, 스페인어: Fundación Joan Miró)은 스페인 바르셀로나에 위치한 미술관이다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/바르셀로네타\" target=\"_blank\" rel=\"noopener noreferrer\">바르셀로네타\u003c/a>\u003cbr>바르셀로네타(La Barceloneta)는 스페인 바르셀로나의 동네이다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/카탈루냐_미술관\" target=\"_blank\" rel=\"noopener noreferrer\">카탈루냐 미술관\u003c/a>\u003cbr>카탈루냐 미술관(카탈루냐어: Museu Nacional d&#x27;Art de Catalunya, 약칭: MNAC)은 1934년에 설립된 카탈루냐 지방 바르셀로나에 위치한 미술관이다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/폼페우_파브라_대학교\" target=\"_blank\" rel=\"noopener noreferrer\">폼페우 파브라 대학교\u003c/a>\u003cbr>폼페우 파브라 대학교(카탈루냐어: Universitat Pompeu Fabra, 영어: Pompeu Fabra University, [uniβəɾsiˈtat pumˈpɛw ˈfaβɾə], UPF)는 스페인 카탈루냐 바르셀로나에 위치한 공립 대학이다. 1990년 카탈루냐 자치 정부에 의해 설립되었으며, 카탈루냐어 언어학자인 폼페우 파브라의 이름을 따서 명명되었다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/로스_카라콜레스\" target=\"_blank\" rel=\"noopener noreferrer\">로스 카라콜레스\u003c/a>\u003cbr>로스 칼라콜레스(스페인어: Los Caracoles)는 스페인 바르셀로나에 있는 레스토랑이다. 1835년 문을 열었다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/몬주이크_마법의_분수\" target=\"_blank\" rel=\"noopener noreferrer\">몬주이크 마법의 분수\u003c/a>\u003cbr>몬주이크 마법의 분수(카탈루냐어: Font màgica de Montjuïc, 스페인어: Font màgica de Montjuïc)는 스페인 바르셀로나 몬주이크의 분수이다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/리세우_폭탄_테러\" target=\"_blank\" rel=\"noopener noreferrer\">리세우 폭탄 테러\u003c/a>\u003cbr>리세우 폭탄 테러(스페인어: Bomba del Liceo, 카탈루냐어: Bomba del Liceu)는 1893년 11월 7일 스페인의 아나키스트 산티아고 살바도르가 바르셀로나의 그란 테아트로 델 리세우에서 20~30명을 살해한 테러 공격이다. 이 폭탄 테러는 카탈루냐 총사령관인 아르세니오 마르티네스 캄포스를 암살하려 했던 파울리 파야스가 처형당한 것에 대한 보복이었다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/바르셀로나_독일관\" target=\"_blank\" rel=\"noopener noreferrer\">바르셀로나 독일관\u003c/a>\u003cbr>바르셀로나 독일관(카탈루냐어: Pavelló alemany, 스페인어: Pabellón alemán)은 스페인 카탈루냐 지방 바르셀로나에 위치한 건축물이다. 본래 1929년 바르셀로나 만국박람회에서 독일관으로 개관되었던 것으로, 종종 이후에도 박람회 개막식에서 독일 관련으로 사용되었다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/카탈루냐_국립도서관\" target=\"_blank\" rel=\"noopener noreferrer\">카탈루냐 국립도서관\u003c/a>\u003cbr>카탈루냐 국립도서관(카탈루냐어: Biblioteca de Catalunya)은 스페인 바르셀로나에 위치한 도서관이다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/에스파냐역\" target=\"_blank\" rel=\"noopener noreferrer\">에스파냐역\u003c/a>\u003cbr>에스파냐역(Estació d&#x27;Espanya) 또는 바르셀로나 - 플라사 에스파냐역(Barcelona - Pl. Espanya →에스파냐 광장역)은 스페인 카탈루냐 바르셀로나 시의 산츠문주이크 구에 위치한 지하 환승역이다.\u003c/p>\u003cp>\u003ca href=\"https://ko.wikipedia.org/wiki/에스파냐_광장_(바르셀로나)\" target=\"_blank\" rel=\"noopener noreferrer\">에스파냐 광장 (바르셀로나)\u003c/a>\u003cbr>에스파냐 광장(카탈루냐어: Plaça d&#x27;Espanya, 스페인어: Plaza de España)은 스페인 바르셀로나에 있는 광장이다.\u003c/p>\u003cp>\u003ca href=\"https://commons.wikimedia.org/wiki/File:Azamara_Quest_Barcelona_Port_Gary_Bembridge_(52217829763).jpg\" target=\"_blank\" rel=\"noopener noreferrer\">\u003cimg loading=\"lazy\" style=\"width:100%;max-width:240px;height:auto\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Azamara_Quest_Barcelona_Port_Gary_Bembridge_%2852217829763%29.jpg/1280px-Azamara_Quest_Barcelona_Port_Gary_Bembridge_%2852217829763%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"File:Azamara Quest Barcelona Port Gary Bembridge (52217829763).jpg\">\u003c/a>\u003cbr>File:Azamara Quest Barcelona Port Gary Bembridge (52217829763).jpg\u003cbr>Gary Bembridge from London, UK · CC BY 2.0\u003c/p>\u003cp>\u003ca href=\"https://commons.wikimedia.org/wiki/File:Barcelona_Dockside_Arial_sho.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">\u003cimg loading=\"lazy\" style=\"width:100%;max-width:240px;height:auto\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Barcelona_Dockside_Arial_sho.jpg/1280px-Barcelona_Dockside_Arial_sho.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"File:Barcelona Dockside Arial sho.jpg\">\u003c/a>\u003cbr>File:Barcelona Dockside Arial sho.jpg\u003cbr>Alex Furr · Attribution\u003c/p>\u003cp>\u003ca href=\"https://commons.wikimedia.org/wiki/File:2016_Port_de_Barcelona_-_97.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">\u003cimg loading=\"lazy\" style=\"width:100%;max-width:240px;height:auto\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/2016_Port_de_Barcelona_-_97.jpg/1280px-2016_Port_de_Barcelona_-_97.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"File:2016 Port de Barcelona - 97.jpg\">\u003c/a>\u003cbr>File:2016 Port de Barcelona - 97.jpg\u003cbr>Jordiferrer · CC BY-SA 4.0\u003c/p>\u003cp>\u003ca href=\"https://commons.wikimedia.org/wiki/File:Porto_Velho_-_panoramio_(4).jpg\" target=\"_blank\" rel=\"noopener noreferrer\">\u003cimg loading=\"lazy\" style=\"width:100%;max-width:240px;height:auto\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Porto_Velho_-_panoramio_%284%29.jpg/1280px-Porto_Velho_-_panoramio_%284%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"File:Porto Velho - panoramio (4).jpg\">\u003c/a>\u003cbr>File:Porto Velho - panoramio (4).jpg\u003cbr>Rodrigo Pereira da S… · CC BY-SA 3.0\u003c/p>\u003cp>\u003ca href=\"https://commons.wikimedia.org/wiki/File:View_onto_Barcelona_Port_from_Montju%C3%AFc_Castle_2.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">\u003cimg loading=\"lazy\" style=\"width:100%;max-width:240px;height:auto\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/View_onto_Barcelona_Port_from_Montju%C3%AFc_Castle_2.jpg/1280px-View_onto_Barcelona_Port_from_Montju%C3%AFc_Castle_2.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"File:View onto Barcelona Port from Montjuïc Castle 2.jpg\">\u003c/a>\u003cbr>File:View onto Barcelona Port from Montjuïc Castle 2.jpg\u003cbr>Amontero · CC BY-SA 4.0\u003c/p>\u003cp>\u003ca href=\"https://commons.wikimedia.org/wiki/File:View_onto_Barcelona_Port_from_Montju%C3%AFc_Castle_1.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">\u003cimg loading=\"lazy\" style=\"width:100%;max-width:240px;height:auto\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/View_onto_Barcelona_Port_from_Montju%C3%AFc_Castle_1.jpg/1280px-View_onto_Barcelona_Port_from_Montju%C3%AFc_Castle_1.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"File:View onto Barcelona Port from Montjuïc Castle 1.jpg\">\u003c/a>\u003cbr>File:View onto Barcelona Port from Montjuïc Castle 1.jpg\u003cbr>Amontero · CC BY-SA 4.0\u003c/p>\u003cp>\u003ca href=\"https://commons.wikimedia.org/wiki/File:El_port_de_Barcelona_des_de_Montju%C3%AFc_-_20200818_191504.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">\u003cimg loading=\"lazy\" style=\"width:100%;max-width:240px;height:auto\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/El_port_de_Barcelona_des_de_Montju%C3%AFc_-_20200818_191504.jpg/1280px-El_port_de_Barcelona_des_de_Montju%C3%AFc_-_20200818_191504.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"File:El port de Barcelona des de Montjuïc - 20200818 191504.jpg\">\u003c/a>\u003cbr>File:El port de Barcelona des de Montjuïc - 20200818 191504.jpg\u003cbr>pere prlpz · CC BY-SA 3.0\u003c/p>\u003cp>\u003ca href=\"https://commons.wikimedia.org/wiki/File:Barcelona_(6827315640).jpg\" target=\"_blank\" rel=\"noopener noreferrer\">\u003cimg loading=\"lazy\" style=\"width:100%;max-width:240px;height:auto\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Barcelona_%286827315640%29.jpg/1280px-Barcelona_%286827315640%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"File:Barcelona (6827315640).jpg\">\u003c/a>\u003cbr>File:Barcelona (6827315640).jpg\u003cbr>Sergey Norin from Moscow, Russia · CC BY 2.0\u003c/p>"}, {"number": 1, "name": "발견지점 1", "position": [40.826832713576174, 12.89419021628502], "kind": "discovery", "content": "\u003cp>\u003ca href=\"https://en.wikipedia.org/wiki/Punta_della_Guardia_Lighthouse\" target=\"_blank\" rel=\"noopener noreferrer\">푸온타 델라 과르디아 등대\u003c/a>\u003cbr>푸온타 델라 과르디아 등대(이탈리아어: Faro di Punta della Guardia)는 이탈리아 폰자에 위치한 활성 등대입니다.\u003c/p>\u003cp>\u003ca href=\"https://en.wikipedia.org/wiki/Chiaia_di_Luna\" target=\"_blank\" rel=\"noopener noreferrer\">키아이아 디 루나\u003c/a>\u003cbr>키아이아 디 루나(Chiaia di Luna)는 이탈리아 폰자 섬에 있는 만과 해변입니다.\u003c/p>\u003cp>\u003ca href=\"https://en.wikipedia.org/wiki/Santi_Silverio_e_Domitilla,_Ponza\" target=\"_blank\" rel=\"noopener noreferrer\">산티 실베리오 에 도미틸라, 폰자\u003c/a>\u003cbr>산티 실베리오 에 도미틸라(Santi Silverio e Domitilla)는 이탈리아 폰자에 위치한 로마 가톨릭 교회입니다.\u003c/p>"}], position=[41.312166, 2.209422999999987], currentPopup="41.3122°, 2.2094°", shipLabel="블랙쉽";
+      const mobile=window.matchMedia('(max-width: 768px)');
+      const archived=true;
+      const homeMap=id==='journey-home-map';
+      function render(){
+        if(!window.L) return;
+        const root=document.getElementById(id);
+        if(!root || root.dataset.mapped || root.closest('[hidden]')) return;
+        root.dataset.mapped='1';root.textContent='';
+        const map=L.map(root,{scrollWheelZoom:false}).setView(position,7);
+        if(homeMap){
+          const syncHomeInteraction=()=>{
+            const enabled=!mobile.matches;
+            ['dragging','touchZoom','doubleClickZoom','boxZoom','keyboard'].forEach(key=>{
+              if(map[key]) map[key][enabled?'enable':'disable']();
+            });
+            if(map.tap) map.tap[enabled?'enable':'disable']();
+            root.style.touchAction=enabled?'':'pan-y';
+          };
+          syncHomeInteraction();
+          if(mobile.addEventListener) mobile.addEventListener('change',syncHomeInteraction);
+          else mobile.addListener(syncHomeInteraction);
+        }
+        if(!homeMap){
+          const wrapper=document.createElement('div');
+          wrapper.className='journey-map-mobile-wrap';
+          root.parentNode.insertBefore(wrapper,root);
+          wrapper.appendChild(root);
+          const toggle=document.createElement('button');
+          toggle.type='button';toggle.className='journey-map-mobile-toggle';
+          toggle.setAttribute('aria-controls',id);
+          const update=()=>{
+            const collapsed=wrapper.classList.contains('journey-map-collapsed');
+            toggle.textContent=collapsed?"\uc9c0\ub3c4 \ud3bc\uce58\uae30":"\uc9c0\ub3c4 \uc811\uae30";
+            toggle.setAttribute('aria-expanded',String(!collapsed));
+            if(!collapsed) setTimeout(()=>map.invalidateSize(),60);
+          };
+          toggle.addEventListener('click',()=>{wrapper.classList.toggle('journey-map-collapsed');update();});
+          wrapper.insertBefore(toggle,root);
+          update();
+        }
+        // 일반 휠은 페이지 스크롤, Ctrl + 휠은 지도 확대·축소에만 사용한다.
+        root.addEventListener('wheel',function(event){
+          if((homeMap && mobile.matches) || !event.ctrlKey || event.deltaY===0) return;
+          event.preventDefault();
+          event.stopPropagation();
+          const point=map.mouseEventToContainerPoint(event);
+          map.setZoomAround(point,map.getZoom()+(event.deltaY<0?1:-1));
+        },{passive:false});
+        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
+          maxZoom:19,attribution:'&copy; OpenStreetMap contributors'
+        }).addTo(map);
+        if(whole.length>1) L.polyline(whole,{color:'#312e81',weight:5,opacity:.95}).addTo(map);
+
+        // 항해 이력은 시간 순서대로 그린다. 같은 길을 여러 번 지나면
+        // 나중에 통과한 항적이 앞선 표시를 덮는다. 색상 자체의 우선권은 없다.
+        for(let i=1;i<travelled.length;i++){
+          L.polyline([travelled[i-1],travelled[i]],{color:'#ef4444',weight:5,opacity:.95}).addTo(map);
+        }
+        let panel=null, activeMarker=null;
+        function closeArchivePopup(){
+          if(panel) panel.remove();
+          panel=null;activeMarker=null;
+        }
+        function positionArchivePopup(){
+          if(!panel)return;
+          const r=root.getBoundingClientRect(), p=map.latLngToContainerPoint(activeMarker.getLatLng());
+          if(!root.getClientRects().length || p.x<0 || p.y<0 || p.x>r.width || p.y>r.height || r.bottom<0 || r.top>innerHeight){closeArchivePopup();return;}
+          const w=panel.offsetWidth,h=panel.offsetHeight,x=r.left+p.x,y=r.top+p.y;
+          panel.style.left=Math.max(8,Math.min(x-w/2,document.documentElement.clientWidth-w-8))+'px';
+          panel.style.top=Math.max(8,Math.min(y-h-12>=8?y-h-12:y+12,innerHeight-h-8))+'px';
+        }
+        function bindStopPopup(marker,content){
+          if(!archived)return marker.bindPopup(content,{maxWidth:280,maxHeight:320});
+          marker.options.bubblingMouseEvents=false;
+          marker.on('click',e=>{
+            if(e.originalEvent)L.DomEvent.stopPropagation(e.originalEvent);
+            const same=activeMarker===marker;closeArchivePopup();if(same)return;
+            activeMarker=marker;panel=document.createElement('div');
+            panel.className='journey-archive-popup';panel.setAttribute('role','dialog');
+            panel.setAttribute('aria-label',"\ud56d\uc801 \uc815\ubcf4");
+            panel.style.cssText='position:fixed;z-index:10000;box-sizing:border-box;width:min(320px,calc(100% - 16px));max-height:min(50dvh,calc(100dvh - 16px));display:flex;align-items:stretch;overflow:hidden;padding:10px 6px 10px 12px;background:#fff;color:#263746;border:1px solid #dce4e8;border-radius:8px;box-shadow:0 3px 12px #18344926;overflow-wrap:anywhere;font:14px/1.5 system-ui,sans-serif;text-align:left';
+            const close=document.createElement('button');close.type='button';close.textContent='×';
+            close.setAttribute('aria-label',"\ub2eb\uae30");
+            close.style.cssText='position:absolute;top:0;right:0;z-index:1;background:#fff;color:#536674;cursor:pointer;font:16px/18px system-ui,sans-serif;border:0;border-radius:4px;padding:0;width:18px;height:18px;margin:0;box-shadow:none';
+            close.addEventListener('click',closeArchivePopup);
+            const scroll=document.createElement('div');
+            scroll.style.cssText='flex:1;min-width:0;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:0 4px 0 0;scrollbar-gutter:stable;scrollbar-width:thin';
+            const frame=document.createElement('div');
+            frame.style.cssText='position:relative;display:flex;flex:1;min-width:0;min-height:0';
+            scroll.className='journey-archive-scroll';
+            scroll.style.paddingRight='4px';
+            scroll.style.scrollbarWidth='auto';
+            const style=document.createElement('style');
+            style.textContent='.journey-archive-scroll::-webkit-scrollbar{width:18px} .journey-archive-scroll::-webkit-scrollbar-track{margin-top:20px;background:transparent} .journey-archive-scroll::-webkit-scrollbar-thumb{background:#b8c5cd;border:6px solid white;border-radius:10px}';
+            panel.append(style);
+            scroll.append(content);frame.append(scroll,close);panel.append(frame);document.body.appendChild(panel);
+            panel.querySelectorAll('p').forEach(p=>{
+              p.style.margin='0 0 8px';
+              const photo=p.querySelector('img');
+              if(photo){
+                p.style.margin='0 0 16px';
+                const link=photo.closest('a');
+                if(link){
+                  link.style.display='block';link.style.margin='0 0 4px';
+                  const separator=link.nextElementSibling;
+                  if(separator && separator.tagName==='BR')separator.remove();
+                }
+                const creditBreak=p.querySelector('br');
+                if(creditBreak){
+                  const credit=document.createElement('span');
+                  credit.style.cssText='display:block;margin-top:2px';
+                  while(creditBreak.nextSibling)credit.appendChild(creditBreak.nextSibling);
+                  creditBreak.replaceWith(credit);
+                }
+              }
+              const heading=p.firstElementChild;
+              if(heading && heading.tagName==='A' && heading.nextElementSibling && heading.nextElementSibling.tagName==='BR' && !heading.querySelector('img')){
+                heading.style.fontWeight='700';
+              }
+            });
+            panel.querySelectorAll('strong').forEach(title=>{title.style.display='block';title.style.marginBottom='12px';title.style.fontWeight='700';});
+            // 사진 묶음의 시작을 지역 설명과 구분한다.
+            const photoGroups=new Set();
+            content.querySelectorAll('p').forEach(p=>{
+              if(!p.querySelector('img') || photoGroups.has(p.parentElement))return;
+              photoGroups.add(p.parentElement);
+              const heading=document.createElement('div');
+              heading.textContent="사진정보";
+              heading.style.cssText='font-weight:700;margin:0 0 8px';
+              const previous=p.previousElementSibling;
+              if(previous && previous.tagName==='P'){
+                previous.style.marginBottom='16px';
+              }
+              p.before(heading);
+            });
+            panel.querySelectorAll('hr').forEach(hr=>{hr.style.cssText='border:0;border-top:1px solid #e1e8ec;margin:6px 0';});
+            panel.querySelectorAll('img').forEach(img=>{img.style.maxWidth='100%';img.style.height='auto';img.style.borderRadius='4px';img.style.display='block';img.addEventListener('load',positionArchivePopup);});
+            positionArchivePopup();close.focus({preventScroll:true});
+          });
+          return marker;
+        }
+        if(archived){
+          map.on('click zoomstart',closeArchivePopup);
+          map.on('move resize',positionArchivePopup);
+          window.addEventListener('scroll',positionArchivePopup,{passive:true});
+          window.addEventListener('resize',positionArchivePopup);
+          document.addEventListener('blackship-voyage-selected',closeArchivePopup);
+          document.addEventListener('keydown',e=>{if(e.key==='Escape')closeArchivePopup();});
+          document.addEventListener('click',e=>{if(panel && !panel.contains(e.target) && !root.contains(e.target))closeArchivePopup();});
+        }
+        const stopLayer=L.layerGroup().addTo(map);
+        function drawStops(){
+          closeArchivePopup();
+          stopLayer.clearLayers();
+          const groups=[];
+          const shipPixel=map.latLngToLayerPoint(position);
+          const merged=[];
+          stops.forEach(stop=>{
+            const aligned=[stop.position[0],stop.position[1]+360*Math.round((position[1]-stop.position[1])/360)];
+            const pixel=map.latLngToLayerPoint(aligned);
+            if(pixel.distanceTo(shipPixel)<=14){merged.push(stop);return;}
+            stop={...stop,position:aligned};
+            const group=groups.find(g=>g.pixel.distanceTo(pixel)<=14);
+            if(group) group.stops.push(stop); else groups.push({pixel,stops:[stop]});
+          });
+          const shipContent=document.createElement('div');
+          const names=[...new Set(merged.map(s=>s.name).filter(Boolean))];
+          const shipTitle=shipLabel+' · '+(names.length?names.join(' / '):currentPopup);
+          if(archived){const title=document.createElement('strong');title.textContent=shipTitle;shipContent.appendChild(title);}
+          else shipContent.textContent=shipTitle;
+          merged.forEach(s=>{if(s.content){const body=document.createElement('div');body.innerHTML=s.content;shipContent.appendChild(body);}});
+          const shipMarker=L.circleMarker(position,{radius:8,color:'#fff',weight:2,fillColor:'#0c6688',fillOpacity:1})
+            .addTo(stopLayer);
+          bindStopPopup(shipMarker,shipContent);
+          groups.forEach(group=>{
+            const stop=group.stops[0];
+            const color=stop.kind==='discovery'?'#b7791f':stop.kind==='origin'?'#0c6688':(stop.kind==='visited'?'#ef4444':(stop.kind==='next'?'#312e81':'#2563eb'));
+            const grouped=group.stops.length>1;
+            const number=grouped?'+'+group.stops.length:stop.number;
+            const marker=number ? L.marker(stop.position,{icon:L.divIcon({className:'',iconSize:[26,26],iconAnchor:[13,13],html:`<span style="display:flex;align-items:center;justify-content:center;width:26px;height:26px;box-sizing:border-box;border:2px solid ${color};border-radius:50%;background:#fff;color:#222;font-size:11px;font-weight:bold">${number}</span>`})}).addTo(stopLayer) : L.circleMarker(stop.position,{radius:6,color,fillColor:'#fff',fillOpacity:1,weight:2}).addTo(stopLayer);
+            const content=document.createElement('div');
+            group.stops.forEach(entry=>{
+              const title=document.createElement(archived?'strong':'div');title.textContent=entry.name;content.appendChild(title);
+              if(entry.content){const body=document.createElement('div');body.innerHTML=entry.content;content.appendChild(body);}
+              if(group.stops.length>1) content.appendChild(document.createElement('hr'));
+            });
+            bindStopPopup(marker,content);
+          });
+        }
+        map.on('zoomend',drawStops);
+        drawStops();
+        // 전체 여정(실제 지나온 항적 + 남은 확정 항로)을 화면에 담는다.
+        // 날짜변경선 부근에서는 두 구간의 경도 세계 복사본을 현재 위치에 맞춘다.
+        const fullBounds=[];
+        if(travelled.length){
+          const offset=360*Math.round((position[1]-travelled[travelled.length-1][1])/360);
+          travelled.forEach(p=>fullBounds.push([p[0],p[1]+offset]));
+        }
+        const planned=whole.length?whole:route;
+        if(planned.length){
+          const offset=360*Math.round((position[1]-planned[0][1])/360);
+          planned.forEach(p=>fullBounds.push([p[0],p[1]+offset]));
+        }
+        fullBounds.push(position);
+        if(fullBounds.length>1) map.fitBounds(L.latLngBounds(fullBounds),{padding:[22,22],maxZoom:9});
+        setTimeout(()=>map.invalidateSize(),100);
+        // Leaflet must recalculate its viewport when the responsive container changes.
+        if(window.ResizeObserver){
+          const observer=new ResizeObserver(()=>map.invalidateSize({pan:false}));
+          observer.observe(root);
+        }
+      }
+      document.addEventListener('blackship-voyage-selected',render);
+      if(window.L){render();return;}
+      if(!document.querySelector('link[data-blackship-leaflet]')){
+        const css=document.createElement('link');css.rel='stylesheet';css.dataset.blackshipLeaflet='1';
+        css.href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';document.head.appendChild(css);
+      }
+      if(!document.querySelector('script[data-blackship-leaflet]')){
+        const js=document.createElement('script');js.dataset.blackshipLeaflet='1';
+        js.src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';
+        js.onload=()=>document.dispatchEvent(new Event('blackship-leaflet-ready'));
+        document.head.appendChild(js);
+      }
+      document.addEventListener('blackship-leaflet-ready',render,{once:true});
+    })();</script><section class="journey-epilogue" style="margin-top:24px"><h2>항해 후일담</h2><div class="journey-epilogue-body" style="overflow-wrap:anywhere"><p>⚓ 플린트: 이번 항로, 나폴리에서 바르셀로나까지의 여정도 무사히 끝났다. 블랙쉽이 물살을 가르며 1,029킬로미터를 조용히 흘러갔지.<br>🐦 갈매기: 그동안 풍경도 좋고, 조용한 바다도 길동무여서 지루할 틈이 없었어. 너도 가끔은 이렇게 바다만 보고 있으면 마음이 편해지지?<br>⚓ 플린트: 맞아, 갈매기야. 말없이 펼쳐지는 바다 풍경은 말을 아끼게 만든다. 우리 둘만 아는 이 순간들, 다음 여행에도 잊지 말자고.<br>🐦 갈매기: 흥, 선장 말도 가끔은 진지해지네. 근데 다음엔 또 어디로 떠나지? 난 어디든 좋아, 바람 불면 날아가면 되니까.<br>⚓ 플린트: 그럼 이젠 조금 쉬면서 다음 항로를 생각하자. 블랙쉽과 함께라면 어디든 새로운 이야기가 기다리고 있을 테니까.</p><p>조용히 잠잠해진 바다 위에서, 플린트호크 선장과 갈매기는 또 다른 모험을 꿈꾸며 잠시 숨을 돌렸다. 평범한 일상 속에서 찾은 여유, 그리고 함께한 바다의 기억들이 그들의 마음 속에 조용히 자리했다.</p></div></section></div></section></section>
+  </main>
+
+  <footer class="site-footer">
+    <p>⚓ Blackship — 끝나지 않는 항해</p>
+    <p>© 2026 Blackship. All rights reserved.</p>
+  </footer>
+  <img class="visitor-counter-tracker" src="https://hits.sh/blackship.kr.svg?label=visitors&amp;color=000000&amp;labelColor=000000" alt="" width="1" height="1" aria-hidden="true">
+  <script>
+  (function () {
+    const header = document.querySelector('.site-header');
+    const mobile = matchMedia('(max-width: 768px) and (hover: none) and (pointer: coarse)');
+    let inverted = false;
+    try { inverted = sessionStorage.getItem('blackship-secret-menu') === '1'; } catch (err) {}
+    function apply() {
+      document.body.classList.toggle('show-pc-menu', mobile.matches && inverted);
+      document.body.classList.toggle('show-mobile-menu', !mobile.matches && inverted);
+    }
+    function flip() {
+      inverted = !inverted;
+      apply();
+      try { sessionStorage.setItem('blackship-secret-menu', inverted ? '1' : '0'); } catch (err) {}
+    }
+    apply();
+    mobile.addEventListener('change', apply);
+    let clicks = 0, lastClick = 0;
+    let motionEnabled = false;
+    let motionReceived = false;
+    let lastMotion = 0, lastShake = 0, shakes = 0, cooldown = 0;
+    function motion(event) {
+      if (!mobile.matches) return;
+      const a = event.acceleration;
+      if (!a || ![a.x, a.y, a.z].every(Number.isFinite)) return;
+      motionReceived = true;
+      const now = performance.now();
+      if (now < cooldown || Math.hypot(a.x, a.y, a.z) < 10 || now - lastMotion < 180) return;
+      lastMotion = now;
+      shakes = now - lastShake > 900 ? 1 : shakes + 1;
+      lastShake = now;
+      if (shakes >= 3) { shakes = 0; cooldown = now + 1800; window.alert('🐦 갈매기: 야! 배 멀미 나잖아! 그만 흔들어!'); }
+    }
+    function enableMotion() {
+      if (!motionEnabled) {
+        window.addEventListener('devicemotion', motion);
+        motionEnabled = true;
+      }
+    }
+    if (typeof DeviceMotionEvent !== 'undefined') enableMotion();
+    if (header) header.addEventListener('click', function (event) {
+      if (event.target.closest('a, button, input, label')) return;
+      const now = performance.now();
+      clicks = now - lastClick > 650 ? 1 : clicks + 1;
+      lastClick = now;
+      if (clicks !== 7) return;
+      clicks = 0;
+      flip();
+    });
+    let permissionRequested = false;
+    document.addEventListener('click', function () {
+      if (!mobile.matches || motionReceived || permissionRequested) return;
+      if (typeof DeviceMotionEvent !== 'undefined' && typeof DeviceMotionEvent.requestPermission === 'function') {
+        permissionRequested = true;
+        DeviceMotionEvent.requestPermission().then(function (permission) {
+          if (permission === 'granted') enableMotion();
+        }).catch(function () {});
+      }
+    }, true);
+  })();
+  </script>
+</body>
+</html>
