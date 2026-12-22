@@ -14,7 +14,7 @@
   <link rel="alternate" hreflang="en" href="https://blackship.kr/en/journey/voyages/20261116T173718Z_16a18321d4d8.html">
   <link rel="alternate" hreflang="x-default" href="https://blackship.kr/journey/voyages/20261116T173718Z_16a18321d4d8.html">
   <link rel="icon" href="../../favicon.ico" type="image/x-icon">
-  <link rel="stylesheet" href="../../style.css?v=464917f10540">
+  <link rel="stylesheet" href="../../style.css?v=969fd71a302c">
 </head>
 <body>
   <header class="site-header">
@@ -176,7 +176,9 @@
             const style=document.createElement('style');
             style.textContent='.journey-archive-scroll::-webkit-scrollbar{width:18px} .journey-archive-scroll::-webkit-scrollbar-track{margin-top:20px;background:transparent} .journey-archive-scroll::-webkit-scrollbar-thumb{background:#b8c5cd;border:6px solid white;border-radius:10px}';
             panel.append(style);
-            scroll.append(content);frame.append(scroll,close);panel.append(frame);document.body.appendChild(panel);
+            // Keep the marker content pristine across repeated popup openings.
+            const popupContent=content.cloneNode(true);
+            scroll.append(popupContent);frame.append(scroll,close);panel.append(frame);document.body.appendChild(panel);
             panel.querySelectorAll('p').forEach(p=>{
               p.style.margin='0 0 8px';
               const photo=p.querySelector('img');
@@ -204,7 +206,7 @@
             panel.querySelectorAll('strong').forEach(title=>{title.style.display='block';title.style.marginBottom='12px';title.style.fontWeight='700';});
             // 사진 묶음의 시작을 지역 설명과 구분한다.
             const photoGroups=new Set();
-            content.querySelectorAll('p').forEach(p=>{
+            popupContent.querySelectorAll('p').forEach(p=>{
               if(!p.querySelector('img') || photoGroups.has(p.parentElement))return;
               photoGroups.add(p.parentElement);
               const heading=document.createElement('div');
