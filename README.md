@@ -6,8 +6,6 @@
 
 ---
 
-This repository is part of the BLACKSHIP infrastructure.
-
-It is maintained for content storage and distribution.
+This repository is part of BLACKSHIP's infrastructure for content storage and distribution.
 
 Official website: https://blackship.kr/
